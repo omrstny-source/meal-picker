@@ -1,0 +1,154 @@
+# id|cs|en|unit|protein|kcal|czk|aisle|flags   (values per 100 g/ml raw, or per piece when unit is pc; unit - = pantry item, no amount)
+# flags: P = check the label for peanut traces, K = check the label for pork
+chicken_breast|kuřecí prsa|chicken breast|g|23|110|20|meat|
+chicken_thigh|kuřecí stehenní řízky|boneless chicken thighs|g|18.5|160|18|meat|
+chicken_thigh_bone|kuřecí stehna s kostí|bone-in chicken thighs|g|13|160|9|meat|
+turkey_breast|krůtí prsa|turkey breast|g|24|110|24|meat|
+turkey_mince|mleté krůtí maso|turkey mince|g|20|150|20|meat|K
+beef_mince|mleté hovězí maso|beef mince|g|20|200|26|meat|K
+beef_stew|hovězí kližka nebo plec|beef shin or chuck|g|21|150|30|meat|
+beef_steak|hovězí na minutky (roštěná)|beef steak (sirloin)|g|21.5|155|48|meat|
+turkey_ham|krůtí šunka (90 % masa)|turkey ham (90% meat)|g|20|105|32|meat|K
+beef_jerky|sušené hovězí (jerky)|beef jerky|g|45|280|180|meat|P
+salmon|filet z lososa|salmon fillet|g|20|205|55|fish|
+smoked_salmon|uzený losos|smoked salmon|g|22|180|85|fish|
+cod|filet z tresky|cod fillet|g|17.5|80|38|fish|
+trout|filet ze pstruha|trout fillet|g|20|140|45|fish|
+shrimp|loupané krevety|peeled shrimp|g|18|85|55|fish|
+tuna|tuňák ve vlastní šťávě (okapaný)|tuna in brine (drained)|g|25|110|35|can|
+sardines|sardinky (okapané)|sardines (drained)|g|23|200|35|can|
+mackerel|uzená makrela|smoked mackerel|g|20|290|30|fish|
+egg|vejce|eggs|pc|6.7|78|5|dairy|
+cottage|cottage|cottage cheese|g|12|95|15|dairy|
+tvaroh|polotučný tvaroh|curd cheese (tvaroh, semi-fat)|g|12|105|14|dairy|
+skyr|bílý skyr|plain skyr|g|11|65|14|dairy|
+yogurt|bílý jogurt|plain yogurt|g|5|70|7|dairy|
+milk|mléko|milk|ml|3.4|47|2.5|dairy|
+cream12|smetana na vaření 12 %|cooking cream 12%|ml|3|135|10|dairy|
+sour_cream|zakysaná smetana|sour cream|g|3|155|10|dairy|
+butter|máslo|butter|g|0.7|740|24|dairy|
+mozzarella|mozzarella|mozzarella|g|18|240|22|dairy|
+eidam|eidam 30 %|edam cheese (30%)|g|29|260|20|dairy|
+cheddar|čedar|cheddar|g|25|400|32|dairy|
+parmesan|parmazán|parmesan|g|34|400|65|dairy|
+feta|feta|feta|g|15|265|28|dairy|
+halloumi|halloumi|halloumi|g|22|320|42|dairy|
+light_cream_cheese|lehký krémový sýr|light cream cheese|g|8|150|20|dairy|
+ricotta|ricotta|ricotta|g|9|150|18|dairy|
+tofu|natural tofu|plain tofu|g|14|130|20|dairy|
+smoked_tofu|uzené tofu|smoked tofu|g|17|170|24|dairy|
+onion|cibule|onion|pc|1|40|3|veg|
+spring_onion|jarní cibulka|spring onion|pc|0.2|5|3|veg|
+garlic|česnek (stroužek)|garlic clove|pc|0.2|5|1.5|veg|
+ginger|čerstvý zázvor|fresh ginger|g|1.8|80|12|veg|
+carrot|mrkev|carrot|pc|0.7|30|3|veg|
+celery_root|celer (bulva)|celeriac|g|1.5|42|5|veg|
+parsley_root|petržel (kořen)|parsley root|pc|1.5|45|8|veg|
+potato|brambory|potatoes|g|2|77|2.5|veg|
+sweet_potato|batáty|sweet potatoes|g|1.6|86|6|veg|
+pepper|paprika|bell pepper|pc|1.5|40|14|veg|
+tomato|rajče|tomato|pc|1|20|8|veg|
+cherry_tomato|cherry rajčata|cherry tomatoes|g|1|20|14|veg|
+cucumber|salátová okurka|cucumber|pc|2|45|22|veg|
+zucchini|cuketa|courgette|pc|3|45|16|veg|
+eggplant|lilek|aubergine|pc|3|70|30|veg|
+broccoli|brokolice|broccoli|g|2.8|34|9|veg|
+cauliflower|květák|cauliflower|g|2|25|7|veg|
+spinach|čerstvý špenát|fresh spinach|g|2.9|23|24|veg|
+frozen_spinach|mražený špenát|frozen spinach|g|3|28|7|frozen|
+mushrooms|žampiony|mushrooms|g|3|25|14|veg|
+cabbage|bílé zelí|white cabbage|g|1.3|25|3|veg|
+red_cabbage|červené zelí|red cabbage|g|1.4|30|4|veg|
+sauerkraut|kysané zelí|sauerkraut|g|1|20|6|veg|
+leek|pórek|leek|pc|2|60|14|veg|
+lettuce|salát (hlávka)|lettuce (head)|pc|2|30|28|veg|
+arugula|rukola|rocket|g|2.6|25|32|veg|
+avocado|avokádo|avocado|pc|3|240|28|veg|
+radish|ředkvičky|radishes|g|0.7|16|12|veg|
+beetroot|vařená červená řepa|cooked beetroot|g|1.7|45|8|veg|
+pumpkin|dýně hokkaido|hokkaido squash|g|1.2|35|6|veg|
+green_beans|zelené fazolky (mražené)|green beans (frozen)|g|1.8|30|8|frozen|
+peas|mražený hrášek|frozen peas|g|5.5|80|8|frozen|
+edamame|loupané edamame (mražené)|shelled edamame (frozen)|g|11|120|26|frozen|
+corn|kukuřice (okapaná)|sweetcorn (drained)|g|3|90|12|can|
+stirfry_veg|mražená wok směs|frozen stir-fry vegetables|g|2|35|11|frozen|
+dill|čerstvý kopr|fresh dill|g|3|40|60|veg|
+parsley|petrželka|parsley|g|3|36|50|veg|
+basil|bazalka|basil|g|3|23|80|veg|
+chives|pažitka|chives|g|3|30|80|veg|
+lemon|citron|lemon|pc|0.5|15|8|veg|
+lime|limetka|lime|pc|0.4|15|10|veg|
+apple|jablko|apple|pc|0.5|80|7|veg|
+banana|banán|banana|pc|1.3|105|7|veg|
+berries|mražené lesní ovoce|frozen berries|g|1|45|16|frozen|
+strawberries|jahody (i mražené)|strawberries (or frozen)|g|0.7|32|16|veg|
+rice|rýže|rice|g|7|350|5|dry|
+pasta|těstoviny|pasta|g|12.5|355|7|dry|
+spaghetti|špagety|spaghetti|g|12.5|355|7|dry|
+lasagne|pláty na lasagne|lasagne sheets|g|12.5|355|12|dry|
+egg_noodles|vaječné nudle|egg noodles|g|12|360|14|dry|
+rice_noodles|rýžové nudle|rice noodles|g|7|360|18|dry|
+gnocchi|gnocchi|gnocchi|g|4|165|12|dry|
+couscous|kuskus|couscous|g|12|360|10|dry|
+bulgur|bulgur|bulgur|g|12|345|9|dry|
+red_lentils|červená čočka|red lentils|g|25|350|10|dry|
+lentils_can|čočka v plechovce (okapaná)|canned lentils (drained)|g|8|105|10|can|
+kidney_beans|červené fazole (okapané)|kidney beans (drained)|g|7.5|110|10|can|
+black_beans|černé fazole (okapané)|black beans (drained)|g|7.5|110|12|can|
+white_beans|bílé fazole (okapané)|white beans (drained)|g|7|100|10|can|
+chickpeas|cizrna (okapaná)|chickpeas (drained)|g|7|130|11|can|
+chopped_tomatoes|krájená rajčata v plechovce|canned chopped tomatoes|g|1.2|22|6|can|
+passata|rajčatová passata|tomato passata|g|1.4|30|6|can|
+tomato_paste|rajčatový protlak|tomato paste|g|4|85|15|can|
+coconut_milk|kokosové mléko|coconut milk|ml|1.5|170|14|can|
+olives|olivy|olives|g|1|150|25|can|
+pickles|kyselé okurky|gherkins|g|0.6|15|10|can|
+capers|kapary|capers|g|2|23|60|can|
+sundried_tomatoes|sušená rajčata|sun-dried tomatoes|g|5|210|45|can|
+bread|žitný chléb (krajíc)|rye bread (slice)|pc|3.5|115|3|bakery|
+tortilla|pšeničná tortilla|wheat tortilla|pc|5|185|8|bakery|
+pita|pita chléb|pita bread|pc|6|170|12|bakery|
+burger_bun|hamburgerová bulka|burger bun|pc|6|180|13|bakery|
+dumplings|houskový knedlík|Czech bread dumplings|g|7|220|8|bakery|
+flour|hladká mouka|plain flour|g|10|345|2|dry|
+spelt_flour|špaldová mouka|spelt flour|g|13|340|6|dry|
+breadcrumbs|strouhanka|breadcrumbs|g|12|350|6|dry|
+starch|kukuřičný škrob|cornflour|g|0|350|10|dry|
+semolina|krupice|semolina|g|11|350|3|dry|
+chia|chia semínka|chia seeds|g|17|450|40|dry|P
+pumpkin_seeds|dýňová semínka|pumpkin seeds|g|30|560|45|dry|P
+sesame|sezam|sesame seeds|g|18|570|25|dry|P
+tahini|tahini|tahini|g|20|600|50|dry|P
+whey|syrovátkový protein (vanilka)|whey protein (vanilla)|g|78|390|75|other|P
+cocoa|kakao|cocoa powder|g|20|350|40|dry|
+dark_chocolate|hořká čokoláda|dark chocolate|g|8|560|45|other|P
+honey|med|honey|g|0|310|25|dry|
+soy_sauce|sójová omáčka|soy sauce|ml|8|55|25|other|P
+oyster_sauce|ústřicová omáčka|oyster sauce|ml|2|110|35|other|P
+teriyaki|teriyaki omáčka|teriyaki sauce|ml|5|110|35|other|P
+miso|miso pasta|miso paste|g|12|190|80|other|P
+pesto|bazalkové pesto|basil pesto|g|5|430|45|other|P
+mustard|hořčice|mustard|g|4|70|10|other|
+mayo|lehká majonéza|light mayonnaise|g|1|270|18|other|
+ketchup|kečup|ketchup|g|1|100|10|other|
+bbq_sauce|BBQ omáčka (jemná)|mild BBQ sauce|g|1|150|20|other|
+nori|řasa nori (plát)|nori sheet|pc|1.2|8|10|other|
+rice_cakes|rýžový chlebíček|rice cake|pc|0.7|35|1.5|dry|
+oil|olivový olej|olive oil|-|0|0|0|pantry|
+salt|sůl a pepř|salt and pepper|-|0|0|0|pantry|
+sweet_paprika|sladká paprika|sweet paprika|-|0|0|0|pantry|
+smoked_paprika|uzená sladká paprika|smoked sweet paprika|-|0|0|0|pantry|
+cumin|římský kmín|ground cumin|-|0|0|0|pantry|
+caraway|kmín|caraway|-|0|0|0|pantry|
+oregano|oregano|oregano|-|0|0|0|pantry|
+thyme|tymián|thyme|-|0|0|0|pantry|
+marjoram|majoránka|marjoram|-|0|0|0|pantry|
+curry|jemné kari koření|mild curry powder|-|0|0|0|pantry|P
+turmeric|kurkuma|turmeric|-|0|0|0|pantry|
+cinnamon|skořice|cinnamon|-|0|0|0|pantry|
+bay|bobkový list a nové koření|bay leaf and allspice|-|0|0|0|pantry|
+vinegar|ocet|vinegar|-|0|0|0|pantry|
+stock|kuřecí nebo zeleninový vývar|chicken or vegetable stock|-|0|0|0|pantry|K
+baking_powder|prášek do pečiva|baking powder|-|0|0|0|pantry|
+vanilla|vanilka|vanilla|-|0|0|0|pantry|
+sweetener|sladidlo nebo cukr|sweetener or sugar|-|0|0|0|pantry|

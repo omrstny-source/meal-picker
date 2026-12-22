@@ -1,0 +1,489 @@
+# Four lines per recipe:
+# id|meal|portions|active min|hands-off min|style|main|keeps days|Czech name|English name|base or empty
+# ingredients (id amount, comma separated; pantry items have no amount)
+# cs: steps separated by " / "      en: the same number of steps
+# --- lunches ---
+chilli-con-carne|lunch|4|15|25|mex|beef|3|Chilli con carne (jemné)|Mild chilli con carne|base
+beef_mince 500, kidney_beans 480, chopped_tomatoes 400, tomato_paste 40, onion 1, garlic 3, pepper 1, rice 280, cumin, sweet_paprika, oregano, oil, salt
+cs: Na oleji zpěněte nakrájenou cibuli a papriku, přidejte maso a opékejte 6 minut, až zhnědne. / Přidejte česnek, protlak, římský kmín, sladkou papriku a oregano, minutu míchejte. / Vlijte rajčata a 100 ml vody, přidejte fazole a vařte pod pokličkou 25 minut. / Mezitím uvařte rýži. Dochuťte solí a pepřem.
+en: Soften the chopped onion and pepper in oil, add the mince and fry for 6 minutes until brown. / Add garlic, tomato paste, cumin, sweet paprika and oregano, stir for a minute. / Pour in the tomatoes and 100 ml water, add the beans and simmer covered for 25 minutes. / Meanwhile cook the rice. Season with salt and pepper.
+spaghetti-bolognese|lunch|4|20|20|med|beef|3|Špagety bolognese|Spaghetti bolognese|base
+beef_mince 500, spaghetti 320, passata 500, tomato_paste 30, onion 1, carrot 2, garlic 2, parmesan 60, oregano, oil, salt
+cs: Najemno nakrájenou cibuli a nastrouhanou mrkev osmahněte 5 minut na oleji. / Přidejte maso a opékejte do hněda, pak česnek, protlak a oregano. / Vlijte passatu a vařte zvolna 20 minut. / Uvařte špagety, smíchejte s omáčkou a posypte parmazánem.
+en: Fry the finely chopped onion and grated carrot in oil for 5 minutes. / Add the mince and brown it, then stir in garlic, tomato paste and oregano. / Pour in the passata and simmer gently for 20 minutes. / Cook the spaghetti, toss with the sauce and top with parmesan.
+koprovka|lunch|4|25|40|czech|beef|2|Koprovka s hovězím a bramborem|Dill sauce with beef and potatoes|base
+beef_stew 700, potato 900, milk 400, cream12 200, flour 40, butter 25, dill 40, bay, vinegar, sweetener, salt
+cs: Maso nakrájejte na 3cm kostky, zalijte vodou, přidejte sůl, bobkový list a nové koření a vařte v tlakovém hrnci 40 minut. / Brambory uvařte v osolené vodě. / Z másla a mouky udělejte světlou jíšku, zašlehejte 400 ml masového vývaru a mléko a 10 minut vařte. / Přidejte smetanu a nasekaný kopr, dochuťte octem, cukrem a solí. Podávejte s masem a bramborem.
+en: Cut the beef into 3 cm cubes, cover with water, add salt, bay and allspice and pressure-cook for 40 minutes. / Boil the potatoes in salted water. / Make a pale roux from butter and flour, whisk in 400 ml of the beef broth and the milk and simmer for 10 minutes. / Add the cream and chopped dill, balance with vinegar, sugar and salt. Serve with the beef and potatoes.
+chicken-breast-potatoes|lunch|4|20|30|czech|chicken|2|Kuřecí prsa s pečeným bramborem|Chicken breast with roast potatoes|base
+chicken_breast 700, potato 1000, yogurt 200, garlic 2, cucumber 1, sweet_paprika, thyme, oil, salt
+cs: Troubu předehřejte na 210 °C. Brambory nakrájejte na měsíčky, promíchejte s olejem, solí a tymiánem a pečte 35 minut. / Kuřecí prsa osolte, posypte paprikou a opečte na pánvi 5–6 minut z každé strany, uvnitř má být 75 °C. / Jogurt smíchejte s česnekem a nastrouhanou okurkou. / Maso nechte 5 minut odpočinout, nakrájejte a podávejte.
+en: Heat the oven to 210 °C. Cut the potatoes into wedges, toss with oil, salt and thyme and roast for 35 minutes. / Season the chicken with salt and paprika and pan-fry for 5–6 minutes per side, to 75 °C inside. / Mix the yogurt with garlic and grated cucumber. / Rest the chicken for 5 minutes, slice and serve.
+rice-veg-chicken|lunch|4|25|0|asian|chicken|2|Rýže se zeleninou a kuřecím|Rice with vegetables and chicken|base
+chicken_breast 600, rice 300, stirfry_veg 500, egg 2, garlic 2, soy_sauce 50, oil, salt
+cs: Uvařte rýži. / Kuřecí nakrájejte na nudličky a na prudkém ohni opékejte 6 minut, odložte. / Na stejné pánvi opečte zeleninu 5 minut, přidejte česnek a rozšlehaná vejce a míchejte, až ztuhnou. / Vraťte maso, přidejte rýži a sójovou omáčku a společně prohřejte.
+en: Cook the rice. / Cut the chicken into strips, fry over high heat for 6 minutes and set aside. / Fry the vegetables in the same pan for 5 minutes, add garlic and beaten eggs and stir until set. / Return the chicken, add the rice and soy sauce and heat through.
+chicken-thighs-rice|lunch|4|15|45|czech|chicken|2|Pečená kuřecí stehna s rýží|Baked chicken thighs with rice|base
+chicken_thigh_bone 1200, rice 280, onion 2, carrot 2, garlic 4, sweet_paprika, caraway, stock, oil, salt
+cs: Troubu předehřejte na 200 °C. Stehna osolte a potřete olejem, paprikou, kmínem a česnekem. / Do pekáče dejte cibuli a mrkev, na ně stehna, podlijte 200 ml vývaru. / Pečte 45 minut dozlatova, uvnitř má být aspoň 75 °C. / Podávejte s rýží a výpekem.
+en: Heat the oven to 200 °C. Salt the thighs and rub with oil, paprika, caraway and garlic. / Put onion and carrot in a roasting tin, thighs on top, and pour in 200 ml stock. / Roast for 45 minutes until golden, at least 75 °C inside. / Serve with rice and the pan juices.
+salmon-potatoes|lunch|4|15|25|med|fish|2|Losos s bramborem a fazolkami|Salmon with potatoes and green beans|base
+salmon 700, potato 900, green_beans 400, lemon 1, yogurt 150, dill 15, oil, salt
+cs: Troubu předehřejte na 200 °C. Brambory uvařte v osolené vodě, posledních 5 minut přidejte fazolky. / Lososa osolte, pokapejte olejem a citronem a pečte 12–14 minut. / Jogurt smíchejte s koprem, solí a citronovou šťávou. / Podávejte s bramborem, fazolkami a koprovým dipem.
+en: Heat the oven to 200 °C. Boil the potatoes in salted water, adding the beans for the last 5 minutes. / Salt the salmon, drizzle with oil and lemon and bake for 12–14 minutes. / Mix the yogurt with dill, salt and lemon juice. / Serve with potatoes, beans and the dill dip.
+beef-goulash|lunch|4|20|45|czech|beef|3|Hovězí guláš s knedlíkem|Beef goulash with dumplings|
+beef_stew 700, onion 4, garlic 3, tomato_paste 30, dumplings 400, sweet_paprika, caraway, marjoram, stock, oil, salt
+cs: Cibuli nakrájejte a v tlakovém hrnci opékejte 10 minut dozlatova. / Přidejte maso na kostky, opečte, vmíchejte papriku, kmín a protlak. / Zalijte 500 ml vývaru a vařte pod tlakem 45 minut. / Přidejte česnek a majoránku, podle potřeby zahustěte varem. Podávejte s knedlíkem.
+en: Chop the onions and fry in the pressure cooker for 10 minutes until golden. / Add the cubed beef, brown it, then stir in paprika, caraway and tomato paste. / Pour in 500 ml stock and cook under pressure for 45 minutes. / Add garlic and marjoram and boil down if needed. Serve with dumplings.
+chicken-paprikash|lunch|4|30|0|czech|chicken|2|Kuře na paprice s těstovinami|Chicken paprikash with pasta|
+chicken_breast 600, pasta 280, onion 2, cream12 250, flour 20, tomato_paste 20, sweet_paprika, stock, oil, salt
+cs: Cibuli zpěněte na oleji, přidejte kuřecí na kostky a opečte. / Stáhněte z ohně, vmíchejte 2 lžíce sladké papriky a protlak, zalijte 400 ml vývaru. / Vařte 12 minut, pak vlijte smetanu rozmíchanou s moukou a 5 minut povařte. / Podávejte s uvařenými těstovinami.
+en: Soften the onion in oil, add the cubed chicken and brown it. / Take off the heat, stir in 2 tbsp sweet paprika and the tomato paste, pour in 400 ml stock. / Simmer for 12 minutes, then add the cream mixed with flour and cook for 5 minutes. / Serve with the cooked pasta.
+turkey-meatballs-tomato|lunch|4|30|10|czech|turkey|3|Krůtí koule v rajské omáčce|Turkey meatballs in tomato sauce|
+turkey_mince 600, egg 1, breadcrumbs 50, passata 700, onion 1, pasta 280, bay, cinnamon, sweetener, oil, salt
+cs: Maso smíchejte s vejcem, strouhankou, solí a pepřem a vytvarujte 20 koulí. / Cibuli zpěněte, přidejte passatu, 200 ml vody, bobkový list, nové koření a špetku skořice. / Koule vložte do omáčky a vařte pod pokličkou 20 minut. / Dochuťte cukrem a solí, podávejte s těstovinami.
+en: Mix the mince with egg, breadcrumbs, salt and pepper and shape 20 balls. / Soften the onion, add passata, 200 ml water, bay, allspice and a pinch of cinnamon. / Add the meatballs and simmer covered for 20 minutes. / Balance with sugar and salt and serve with pasta.
+beef-svickova-style|lunch|4|30|45|czech|beef|3|Odlehčená svíčková|Lighter svíčková (beef in root vegetable sauce)|
+beef_stew 700, carrot 4, celery_root 200, parsley_root 1, onion 1, cream12 200, mustard 20, lemon 1, dumplings 400, bay, thyme, vinegar, salt, oil
+cs: Zeleninu nakrájejte a v tlakovém hrnci osmahněte do zlatova. / Přidejte maso vcelku na 4 kusy, bobkový list, nové koření, tymián, sůl a 500 ml vody a vařte pod tlakem 45 minut. / Maso vyjměte, koření vyhoďte a zeleninu s vývarem rozmixujte dohladka. / Vmíchejte smetanu a hořčici, dochuťte citronem. Podávejte s knedlíkem.
+en: Chop the vegetables and fry in the pressure cooker until golden. / Add the beef in 4 pieces, bay, allspice, thyme, salt and 500 ml water and cook under pressure for 45 minutes. / Take out the beef, discard the whole spices and blend the vegetables with the broth until smooth. / Stir in cream and mustard and sharpen with lemon. Serve with dumplings.
+chicken-spinach-potato|lunch|4|30|0|czech|chicken|2|Kuřecí nudličky se špenátem a bramborem|Chicken strips with spinach and potatoes|
+chicken_breast 600, frozen_spinach 600, potato 900, cream12 100, garlic 4, flour 15, oil, salt
+cs: Brambory uvařte v osolené vodě. / Kuřecí nakrájejte na nudličky, osolte a opékejte 7 minut. / Špenát rozpusťte v hrnci s česnekem, zaprašte moukou, přidejte smetanu a 5 minut povařte. / Podávejte společně.
+en: Boil the potatoes in salted water. / Slice the chicken into strips, salt and fry for 7 minutes. / Melt the spinach in a pot with the garlic, dust with flour, add the cream and cook for 5 minutes. / Serve together.
+lentils-egg-turkey|lunch|4|25|0|czech|turkey|3|Čočka na kyselo s krůtím a vejcem|Sour lentils with turkey and egg|
+lentils_can 960, turkey_breast 350, egg 4, onion 2, pickles 200, flour 20, vinegar, sweetener, oil, salt
+cs: Vejce uvařte natvrdo 9 minut. / Cibuli osmahněte dozlatova, zaprašte moukou, přidejte čočku a 200 ml vody a 10 minut vařte. / Krůtí nakrájejte na plátky, osolte a opečte 3–4 minuty z každé strany. / Čočku dochuťte octem, cukrem a solí a podávejte s masem, vejcem a okurkou.
+en: Hard-boil the eggs for 9 minutes. / Fry the onion until golden, dust with flour, add lentils and 200 ml water and cook for 10 minutes. / Slice the turkey, salt and fry for 3–4 minutes per side. / Season the lentils with vinegar, sugar and salt and serve with turkey, egg and gherkins.
+stuffed-peppers|lunch|4|25|40|czech|beef|3|Plněné papriky v rajské|Stuffed peppers in tomato sauce|
+beef_mince 650, pepper 6, rice 200, egg 1, onion 1, passata 700, garlic 2, bay, sweetener, salt, oil
+cs: Rýži předvařte 8 minut. Maso smíchejte s polovinou rýže, vejcem, česnekem, solí a pepřem. / Papriky zbavte semínek a naplňte směsí. / Cibuli zpěněte, přidejte passatu, 300 ml vody, bobkový list a nové koření, vložte papriky. / Vařte pod pokličkou 40 minut, dochuťte cukrem a podávejte se zbylou dovařenou rýží.
+en: Par-boil the rice for 8 minutes. Mix the mince with half the rice, egg, garlic, salt and pepper. / Deseed the peppers and fill them. / Soften the onion, add passata, 300 ml water, bay and allspice and put in the peppers. / Simmer covered for 40 minutes, balance with sugar and serve with the remaining rice, cooked through.
+trout-potato-salad|lunch|4|25|15|czech|fish|2|Pstruh s lehkým bramborovým salátem|Trout with light potato salad|
+trout 650, potato 800, egg 3, skyr 200, mustard 20, pickles 150, spring_onion 3, lemon 1, caraway, butter 20, salt
+cs: Brambory uvařte ve slupce, vejce natvrdo. Vychlaďte a nakrájejte. / Smíchejte skyr, hořčici, trochu nálevu z okurek a sůl, přidejte brambory, vejce, okurky a cibulku. / Filety osolte, okmínujte a opečte na másle 4 minuty po kůži a 2 minuty z druhé strany. / Podávejte s citronem.
+en: Boil the potatoes in their skins and hard-boil the eggs. Cool and chop. / Mix skyr, mustard, a little gherkin brine and salt, then fold in potatoes, eggs, gherkins and spring onion. / Season the fillets with salt and caraway and fry in butter for 4 minutes skin down and 2 minutes on the other side. / Serve with lemon.
+lasagne-turkey|lunch|4|30|35|med|turkey|3|Krůtí lasagne s ricottou|Turkey lasagne with ricotta|
+turkey_mince 500, lasagne 200, ricotta 250, passata 600, frozen_spinach 300, mozzarella 125, onion 1, garlic 2, oregano, oil, salt
+cs: Cibuli a maso osmahněte, přidejte česnek, oregano a passatu a vařte 10 minut. / Rozmražený špenát vymačkejte a smíchejte s ricottou a solí. / V zapékací míse vrstvěte omáčku, pláty a špenátovou ricottu, navrch dejte mozzarellu. / Pečte 35 minut při 190 °C, před krájením nechte 10 minut stát.
+en: Fry the onion and mince, add garlic, oregano and passata and simmer for 10 minutes. / Squeeze the thawed spinach and mix with ricotta and salt. / Layer sauce, lasagne sheets and spinach ricotta in a baking dish and top with mozzarella. / Bake for 35 minutes at 190 °C and rest for 10 minutes before cutting.
+chicken-pesto-pasta|lunch|4|25|0|med|chicken|2|Těstoviny s kuřecím, pestem a rajčaty|Pasta with chicken, pesto and tomatoes|
+chicken_breast 550, pasta 320, pesto 90, cherry_tomato 300, arugula 60, parmesan 40, oil, salt
+cs: Uvařte těstoviny, hrnek vody si nechte. / Kuřecí na kostky opékejte 7 minut, přidejte rajčata a 3 minuty restujte. / Přidejte těstoviny, pesto a trochu vody z těstovin. / Vmíchejte rukolu a posypte parmazánem.
+en: Cook the pasta and keep a cup of the water. / Fry the diced chicken for 7 minutes, add tomatoes and cook for 3 minutes. / Add pasta, pesto and a splash of pasta water. / Fold in the rocket and top with parmesan.
+greek-chicken-bowl|lunch|4|30|0|med|chicken|2|Řecká miska s kuřecím a tzatziki|Greek chicken bowl with tzatziki|
+chicken_breast 600, bulgur 260, skyr 300, cucumber 2, tomato 4, feta 100, olives 80, garlic 2, lemon 1, oregano, oil, salt
+cs: Bulgur zalijte dvojnásobkem horké vody, 12 minut vařte. / Kuřecí na kostky ochuťte oreganem, citronem a solí a opékejte 8 minut. / Jednu okurku nastrouhejte, vymačkejte a smíchejte se skyrem a česnekem. / Misky naplňte bulgurem, masem, rajčaty, zbylou okurkou, fetou, olivami a tzatziki.
+en: Cook the bulgur in twice its volume of water for 12 minutes. / Season the diced chicken with oregano, lemon and salt and fry for 8 minutes. / Grate and squeeze one cucumber and mix with skyr and garlic. / Fill bowls with bulgur, chicken, tomatoes, remaining cucumber, feta, olives and tzatziki.
+chicken-mushroom-risotto|lunch|4|40|0|med|chicken|2|Kuřecí rizoto s houbami|Chicken and mushroom risotto|
+chicken_breast 550, rice 320, mushrooms 400, onion 1, parmesan 70, butter 20, thyme, stock, oil, salt
+cs: Kuřecí na kostky opečte a odložte. Na stejné pánvi opečte houby. / V hrnci zpěněte cibuli, přidejte suchou rýži a 2 minuty míchejte. / Postupně přilévejte asi 1 l horkého vývaru a míchejte 18–20 minut. / Vmíchejte maso, houby, máslo, parmazán a tymián.
+en: Brown the diced chicken and set aside. Fry the mushrooms in the same pan. / Soften the onion in a pot, add the dry rice and stir for 2 minutes. / Add about 1 l of hot stock gradually, stirring for 18–20 minutes. / Stir in chicken, mushrooms, butter, parmesan and thyme.
+mediterranean-cod|lunch|4|20|25|med|fish|2|Treska pečená s rajčaty a bílými fazolemi|Cod baked with tomatoes and white beans|
+cod 700, white_beans 480, cherry_tomato 400, olives 80, onion 1, garlic 3, couscous 160, lemon 1, parsley 15, oregano, oil, salt
+cs: Troubu předehřejte na 200 °C. V pekáči smíchejte fazole, rajčata, olivy, cibuli, česnek, oregano a olej, pečte 12 minut. / Navrch položte osolenou tresku a pečte dalších 12–14 minut. / Kuskus zalijte horkou vodou a nechte 5 minut pod pokličkou. / Posypte petrželkou a pokapejte citronem.
+en: Heat the oven to 200 °C. Mix beans, tomatoes, olives, onion, garlic, oregano and oil in a tin and roast for 12 minutes. / Lay the salted cod on top and bake for another 12–14 minutes. / Cover the couscous with hot water and leave for 5 minutes under a lid. / Finish with parsley and lemon.
+beef-moussaka|lunch|4|35|30|med|beef|3|Odlehčená musaka|Lighter moussaka|
+beef_mince 550, eggplant 2, potato 500, chopped_tomatoes 400, onion 1, garlic 2, skyr 300, egg 2, parmesan 50, cinnamon, oregano, oil, salt
+cs: Lilek a brambory nakrájejte na plátky, potřete olejem a pečte 20 minut při 210 °C. / Maso opečte s cibulí a česnekem, přidejte rajčata, oregano a špetku skořice, 10 minut vařte. / Do mísy vrstvěte brambory, maso a lilek. Skyr smíchejte s vejci a parmazánem a nalijte navrch. / Pečte 30 minut při 190 °C.
+en: Slice the aubergine and potatoes, brush with oil and roast for 20 minutes at 210 °C. / Brown the mince with onion and garlic, add tomatoes, oregano and a pinch of cinnamon and cook for 10 minutes. / Layer potatoes, meat and aubergine in a dish. Mix skyr with eggs and parmesan and pour over. / Bake for 30 minutes at 190 °C.
+tuna-tomato-pasta|lunch|4|20|0|med|fish|2|Těstoviny s tuňákem a kapary|Pasta with tuna and capers|
+tuna 400, pasta 360, chopped_tomatoes 400, olives 80, capers 30, garlic 3, parmesan 50, oregano, oil, salt
+cs: Uvařte těstoviny. / Na oleji krátce orestujte česnek, přidejte rajčata a oregano a vařte 8 minut. / Vmíchejte olivy, kapary a tuňáka, jen prohřejte. / Smíchejte s těstovinami a posypte parmazánem.
+en: Cook the pasta. / Briefly fry the garlic in oil, add tomatoes and oregano and simmer for 8 minutes. / Stir in olives, capers and tuna, just to warm through. / Toss with the pasta and top with parmesan.
+gnocchi-turkey-spinach|lunch|4|25|0|med|turkey|2|Gnocchi s krůtím a špenátem|Gnocchi with turkey and spinach|
+turkey_breast 550, gnocchi 700, spinach 200, light_cream_cheese 150, sundried_tomatoes 60, garlic 2, stock, oil, salt
+cs: Krůtí nakrájejte na kostky a opékejte 7 minut. / Přidejte česnek, sušená rajčata, krémový sýr a 150 ml vývaru a rozmíchejte. / Gnocchi uvařte podle obalu. / Do omáčky přidejte špenát, nechte zavadnout a vmíchejte gnocchi.
+en: Dice the turkey and fry for 7 minutes. / Add garlic, sun-dried tomatoes, cream cheese and 150 ml stock and stir smooth. / Cook the gnocchi as the pack says. / Wilt the spinach in the sauce and fold in the gnocchi.
+teriyaki-salmon-rice|lunch|4|25|0|asian|fish|2|Teriyaki losos s rýží a brokolicí|Teriyaki salmon with rice and broccoli|
+salmon 600, rice 280, broccoli 500, teriyaki 100, edamame 150, sesame 10, oil, salt
+cs: Uvařte rýži. / Lososa opečte 4 minuty po kůži a 2 minuty z druhé strany, přelijte teriyaki a nechte zhoustnout. / Brokolici a edamame vařte v páře 5 minut. / Rozdělte do misek a posypte sezamem.
+en: Cook the rice. / Fry the salmon for 4 minutes skin down and 2 minutes on the other side, pour over the teriyaki and let it thicken. / Steam the broccoli and edamame for 5 minutes. / Divide into bowls and sprinkle with sesame.
+beef-broccoli|lunch|4|25|0|asian|beef|2|Hovězí s brokolicí a rýží|Beef and broccoli with rice|
+beef_steak 600, broccoli 600, rice 280, oyster_sauce 60, soy_sauce 40, garlic 3, ginger 15, starch 15, oil
+cs: Uvařte rýži. Hovězí nakrájejte na tenké plátky a obalte ve škrobu. / Brokolici opékejte 4 minuty s trochou vody, odložte. / Na prudkém ohni opečte maso 2–3 minuty, přidejte česnek a zázvor. / Vlijte ústřicovou a sójovou omáčku s 80 ml vody, přidejte brokolici a minutu povařte.
+en: Cook the rice. Slice the beef thinly and coat in cornflour. / Fry the broccoli for 4 minutes with a splash of water and set aside. / Fry the beef over high heat for 2–3 minutes, add garlic and ginger. / Add oyster and soy sauce with 80 ml water, return the broccoli and cook for a minute.
+chicken-coconut-curry|lunch|4|30|0|asian|chicken|3|Jemné kuřecí kari s kokosem|Mild chicken coconut curry|
+chicken_breast 650, coconut_milk 300, rice 260, pepper 2, onion 1, peas 200, ginger 15, garlic 3, curry, turmeric, oil, salt
+cs: Uvařte rýži. / Cibuli zpěněte, přidejte česnek, zázvor, kari a kurkumu a minutu míchejte. / Přidejte kuřecí na kostky a papriku, opékejte 5 minut. / Vlijte kokosové mléko a vařte 12 minut, na konci přidejte hrášek.
+en: Cook the rice. / Soften the onion, add garlic, ginger, curry and turmeric and stir for a minute. / Add diced chicken and pepper and fry for 5 minutes. / Pour in the coconut milk and simmer for 12 minutes, adding the peas at the end.
+turkey-noodles|lunch|4|20|0|asian|turkey|2|Krůtí nudle s wok zeleninou|Turkey noodles with stir-fried vegetables|
+turkey_mince 550, egg_noodles 280, stirfry_veg 600, soy_sauce 60, garlic 3, ginger 15, honey 15, sesame 10, oil
+cs: Uvařte nudle a propláchněte. / Maso opékejte 6 minut, přidejte česnek a zázvor. / Přidejte zeleninu a 5 minut restujte na prudkém ohni. / Vmíchejte nudle, sójovou omáčku a med, posypte sezamem.
+en: Cook and rinse the noodles. / Fry the mince for 6 minutes, add garlic and ginger. / Add the vegetables and stir-fry over high heat for 5 minutes. / Toss in noodles, soy sauce and honey and sprinkle with sesame.
+butter-chicken|lunch|4|30|0|asian|chicken|3|Jemné máslové kuře|Mild butter chicken|
+chicken_thigh 750, passata 400, cream12 150, yogurt 100, butter 20, rice 260, onion 1, garlic 3, ginger 15, curry, turmeric, cinnamon, salt
+cs: Kuřecí na kostky smíchejte s jogurtem, kari, kurkumou a solí. / Cibuli zpěněte na másle, přidejte česnek a zázvor, pak maso a opékejte 7 minut. / Vlijte passatu, přidejte špetku skořice a 12 minut vařte. / Zjemněte smetanou a podávejte s rýží.
+en: Mix the diced chicken with yogurt, curry, turmeric and salt. / Soften the onion in butter, add garlic and ginger, then the chicken and fry for 7 minutes. / Pour in the passata, add a pinch of cinnamon and simmer for 12 minutes. / Finish with cream and serve with rice.
+red-lentil-dal-chicken|lunch|4|30|0|asian|legumes|3|Dál z červené čočky s kuřecím|Red lentil dal with chicken|
+red_lentils 300, chicken_breast 400, coconut_milk 200, chopped_tomatoes 400, onion 1, garlic 3, ginger 15, spinach 150, curry, turmeric, oil, salt
+cs: Kuřecí na kostky opečte 6 minut a odložte. / Zpěněte cibuli, přidejte česnek, zázvor, kari a kurkumu. / Přidejte propláchnutou čočku, rajčata, kokosové mléko a 600 ml vody a vařte 18 minut. / Vmíchejte špenát a maso a prohřejte.
+en: Fry the diced chicken for 6 minutes and set aside. / Soften the onion, add garlic, ginger, curry and turmeric. / Add rinsed lentils, tomatoes, coconut milk and 600 ml water and simmer for 18 minutes. / Stir in the spinach and chicken and heat through.
+bibimbap|lunch|4|35|0|asian|beef|2|Korejská miska s hovězím (nepálivá)|Korean-style beef bowl, not hot|
+beef_mince 500, egg 4, rice 280, carrot 3, spinach 200, cucumber 1, soy_sauce 60, garlic 3, honey 15, sesame 10, oil
+cs: Uvařte rýži. / Maso opečte dohněda, přidejte česnek, sójovou omáčku a med a nechte odpařit. / Mrkev na nudličky krátce orestujte, pak nechte zavadnout špenát. / Do misek dejte rýži, maso, zeleninu a okurku, navrch volské oko a sezam.
+en: Cook the rice. / Brown the mince, add garlic, soy sauce and honey and let it reduce. / Briefly fry carrot matchsticks, then wilt the spinach. / Fill bowls with rice, beef, vegetables and cucumber and top with a fried egg and sesame.
+shrimp-fried-rice|lunch|4|25|0|asian|fish|2|Smažená rýže s krevetami a vejcem|Shrimp and egg fried rice|
+shrimp 550, egg 5, rice 300, peas 250, carrot 2, spring_onion 4, garlic 3, soy_sauce 60, oil
+cs: Uvařte rýži a nechte ji na talíři vychladnout. / Krevety opékejte 3 minuty, až zrůžoví, a odložte. / Osmahněte mrkev s česnekem, přidejte vejce a míchejte. / Přidejte rýži, hrášek a sójovou omáčku, 4 minuty opékejte a vmíchejte krevety a cibulku.
+en: Cook the rice and let it cool on a plate. / Fry the shrimp for 3 minutes until pink and set aside. / Fry carrot with garlic, add the eggs and scramble. / Add rice, peas and soy sauce, fry for 4 minutes and fold in shrimp and spring onion.
+burrito-bowl|lunch|4|30|0|mex|chicken|3|Burrito miska s kuřecím|Chicken burrito bowl|
+chicken_breast 550, rice 240, black_beans 400, corn 200, tomato 3, avocado 1, lime 1, sour_cream 100, cumin, smoked_paprika, oregano, oil, salt
+cs: Uvařte rýži. / Kuřecí ochuťte římským kmínem, uzenou paprikou, oreganem a solí, opečte vcelku 6 minut z každé strany a nakrájejte. / Fazole s kukuřicí prohřejte na pánvi. / Rozdělte do misek s rajčaty, avokádem, limetkou a zakysanou smetanou.
+en: Cook the rice. / Season the chicken with cumin, smoked paprika, oregano and salt, fry whole for 6 minutes per side and slice. / Warm the beans and corn in the pan. / Divide into bowls with tomatoes, avocado, lime and sour cream.
+beef-burgers|lunch|4|30|0|mex|beef|2|Domácí burger se salátem coleslaw|Homemade burgers with coleslaw|
+beef_mince 600, burger_bun 4, cheddar 60, cabbage 400, carrot 2, yogurt 150, mustard 15, tomato 2, pickles 80, onion 1, vinegar, salt
+cs: Zelí a mrkev nakrouhejte, smíchejte s jogurtem, hořčicí, octem a solí. / Z masa vytvarujte 4 placky, osolte je až před smažením. / Opékejte 4–5 minut z každé strany, uvnitř má být 71 °C, na konci přidejte čedar. / Bulky opečte a naplňte. Na druhý den skladujte placky zvlášť.
+en: Shred the cabbage and carrots and mix with yogurt, mustard, vinegar and salt. / Shape 4 patties and salt them just before frying. / Fry for 4–5 minutes per side to 71 °C inside, adding the cheddar at the end. / Toast the buns and fill. For the next day, store the patties separately.
+pulled-chicken-bbq|lunch|4|15|25|mex|chicken|3|Trhané BBQ kuře s batáty|Pulled BBQ chicken with sweet potatoes|
+chicken_breast 700, bbq_sauce 120, sweet_potato 900, cabbage 300, yogurt 100, onion 1, smoked_paprika, vinegar, stock, oil, salt
+cs: Do tlakového hrnce dejte kuřecí, cibuli, BBQ omáčku, uzenou papriku a 150 ml vývaru a vařte pod tlakem 15 minut. / Batáty na kostky promíchejte s olejem a pečte 25 minut při 210 °C. / Maso roztrhejte vidličkami a omáčku krátce svařte. / Zelí smíchejte s jogurtem, octem a solí a podávejte.
+en: Put chicken, onion, BBQ sauce, smoked paprika and 150 ml stock in the pressure cooker and cook under pressure for 15 minutes. / Toss diced sweet potatoes in oil and roast for 25 minutes at 210 °C. / Shred the chicken with forks and reduce the sauce briefly. / Mix the cabbage with yogurt, vinegar and salt and serve.
+turkey-enchiladas|lunch|4|25|20|mex|turkey|3|Zapečené enchiladas s krůtím|Baked turkey enchiladas|
+turkey_mince 500, tortilla 8, black_beans 240, passata 500, mozzarella 125, onion 1, pepper 1, garlic 2, cumin, smoked_paprika, oregano, oil, salt
+cs: Cibuli, papriku a maso opečte, přidejte česnek, koření, fazole a 100 ml passaty. / Směs zabalte do tortill a naskládejte do zapékací mísy. / Zalijte zbylou passatou s oreganem a posypte mozzarellou. / Pečte 20 minut při 200 °C.
+en: Fry onion, pepper and mince, add garlic, spices, beans and 100 ml of the passata. / Roll the filling in the tortillas and pack into a baking dish. / Cover with the remaining passata and oregano and top with mozzarella. / Bake for 20 minutes at 200 °C.
+beef-taco-rice|lunch|4|25|0|mex|beef|3|Taco rýže na jedné pánvi|One-pan taco rice|
+beef_mince 600, rice 280, chopped_tomatoes 400, corn 200, pepper 1, onion 1, cheddar 60, lettuce 1, cumin, smoked_paprika, stock, oil, salt
+cs: Cibuli, papriku a maso opečte dohněda, přidejte koření. / Přidejte suchou rýži, rajčata, kukuřici a 450 ml vývaru. / Vařte pod pokličkou 16–18 minut, až rýže změkne. / Posypte čedarem a podávejte s nakrájeným salátem.
+en: Brown the onion, pepper and mince, then add the spices. / Add dry rice, tomatoes, corn and 450 ml stock. / Cook covered for 16–18 minutes until the rice is tender. / Top with cheddar and serve with shredded lettuce.
+chicken-caesar-salad|lunch|4|30|0|mex|chicken|2|Caesar salát s kuřecím a krutony|Chicken Caesar salad with croutons|
+chicken_breast 650, lettuce 2, bread 4, parmesan 60, skyr 200, mustard 15, capers 20, garlic 1, lemon 1, egg 2, oil, salt
+cs: Kuřecí osolte a opékejte 6 minut z každé strany, nakrájejte. Vejce uvařte natvrdo. / Chléb na kostky opečte na oleji dokřupava. / Skyr smíchejte s hořčicí, nasekanými kapary, česnekem, citronem a polovinou parmazánu. / Smíchejte se salátem, masem, vejci a krutony. Na druhý den míchejte až před jídlem.
+en: Salt the chicken, fry for 6 minutes per side and slice. Hard-boil the eggs. / Fry the bread cubes in oil until crisp. / Mix skyr with mustard, chopped capers, garlic, lemon and half the parmesan. / Toss with lettuce, chicken, eggs and croutons. For the next day, dress it just before eating.
+lentil-bolognese-beef|lunch|4|20|25|med|legumes|3|Boloňské ragú s čočkou a hovězím|Lentil and beef ragù with pasta|
+beef_mince 300, red_lentils 180, pasta 320, passata 600, carrot 2, onion 1, garlic 3, parmesan 50, oregano, stock, oil, salt
+cs: Zpěněte cibuli s mrkví, přidejte maso a opečte. / Přidejte česnek, oregano, propláchnutou čočku, passatu a 400 ml vývaru. / Vařte 25 minut, občas promíchejte. / Podávejte s těstovinami a parmazánem.
+en: Soften onion and carrot, add the mince and brown it. / Add garlic, oregano, rinsed lentils, passata and 400 ml stock. / Simmer for 25 minutes, stirring now and then. / Serve with pasta and parmesan.
+chicken-shawarma-tray|lunch|4|15|30|med|chicken|2|Kuřecí shawarma z plechu|Sheet-pan chicken shawarma|
+chicken_thigh 650, chickpeas 400, onion 2, pepper 2, pita 4, yogurt 200, garlic 2, lemon 1, cucumber 1, cumin, sweet_paprika, turmeric, oil, salt
+cs: Troubu předehřejte na 220 °C. Kuřecí na proužky smíchejte s olejem, kořením, solí a půlkou citronu. / Na plech dejte cizrnu, cibuli, papriku a maso a pečte 28–30 minut. / Jogurt smíchejte s česnekem a citronem. / Podávejte v pita chlebu s okurkou a omáčkou.
+en: Heat the oven to 220 °C. Toss chicken strips with oil, spices, salt and half the lemon. / Spread chickpeas, onion, pepper and chicken on a tray and roast for 28–30 minutes. / Mix the yogurt with garlic and lemon. / Serve in pita with cucumber and the sauce.
+chicken-zucchini-meatballs|lunch|4|30|15|med|chicken|3|Kuřecí kuličky s cuketou a kuskusem|Chicken and courgette meatballs with couscous|
+chicken_breast 600, zucchini 2, egg 1, breadcrumbs 50, feta 100, couscous 220, yogurt 200, garlic 2, lemon 1, oregano, oil, salt
+cs: Cuketu nastrouhejte, osolte a po 5 minutách vymačkejte. Kuřecí rozmixujte nahrubo. / Smíchejte maso, cuketu, vejce, strouhanku, česnek a oregano a vytvarujte 20 kuliček. / Pečte 18 minut při 210 °C, uvnitř má být 75 °C. / Kuskus zalijte horkou vodou, vmíchejte fetu a citron a podávejte s jogurtem.
+en: Grate and salt the courgettes and squeeze after 5 minutes. Pulse the chicken coarsely in a blender. / Mix chicken, courgette, egg, breadcrumbs, garlic and oregano and shape 20 balls. / Bake for 18 minutes at 210 °C, to 75 °C inside. / Cover the couscous with hot water, stir in feta and lemon and serve with yogurt.
+# --- breakfasts ---
+cottage-omelette|breakfast|2|10|0|warm|eggs|1|Omeleta s cottage a špenátem|Cottage cheese and spinach omelette|
+egg 5, cottage 200, spinach 60, bread 2, butter 5, salt
+cs: Vejce rozšlehejte se solí. / Na másle nechte zavadnout špenát, vlijte vejce a na mírném ohni nechte 3 minuty tuhnout. / Na půlku dejte cottage, přeložte a podávejte s chlebem.
+en: Beat the eggs with salt. / Wilt the spinach in butter, pour in the eggs and let them set on low heat for 3 minutes. / Spoon cottage cheese on one half, fold and serve with bread.
+shakshuka|breakfast|2|15|0|warm|eggs|1|Jemná šakšuka s fetou|Mild shakshuka with feta|
+egg 6, chopped_tomatoes 400, pepper 1, onion 1, feta 100, bread 2, cumin, sweet_paprika, oil, salt
+cs: Cibuli a papriku osmahněte 5 minut, přidejte římský kmín a sladkou papriku. / Vlijte rajčata a 5 minut vařte. / Udělejte důlky, rozklepněte vejce a pod pokličkou vařte 5 minut. / Posypte fetou a podávejte s chlebem.
+en: Fry onion and pepper for 5 minutes, add cumin and sweet paprika. / Pour in the tomatoes and simmer for 5 minutes. / Make wells, crack in the eggs and cook covered for 5 minutes. / Crumble over the feta and serve with bread.
+egg-muffins-turkey|breakfast|2|10|20|prep|eggs|3|Vaječné muffiny s krůtí šunkou|Egg muffins with turkey ham|
+egg 6, turkey_ham 80, eidam 40, pepper 1, spinach 40, salt
+cs: Troubu předehřejte na 180 °C a formu na muffiny vymažte. / Vejce rozšlehejte, přidejte nakrájenou šunku, papriku, špenát a sýr. / Rozdělte do 6 důlků a pečte 20 minut. V lednici vydrží 3 dny.
+en: Heat the oven to 180 °C and grease a muffin tin. / Beat the eggs and add chopped turkey ham, pepper, spinach and cheese. / Divide between 6 holes and bake for 20 minutes. They keep for 3 days in the fridge.
+breakfast-quesadilla|breakfast|2|12|0|warm|eggs|1|Snídaňová quesadilla s vejci|Breakfast egg quesadilla|
+egg 4, tortilla 2, eidam 80, turkey_ham 80, tomato 1, chives 5, salt
+cs: Vejce míchejte na pánvi doměkka. / Na půlky tortill dejte sýr, šunku, vejce a pažitku a přeložte. / Opékejte 2 minuty z každé strany a podávejte s rajčetem.
+en: Softly scramble the eggs. / Put cheese, turkey ham, egg and chives on half of each tortilla and fold. / Fry for 2 minutes per side and serve with tomato.
+cottage-pancakes|breakfast|2|15|0|sweet|dairy|1|Lívance z cottage|Cottage cheese pancakes|
+cottage 250, egg 3, spelt_flour 70, skyr 100, berries 150, cinnamon, baking_powder, oil
+cs: Cottage, vejce, mouku, prášek do pečiva a skořici rozmixujte dohladka. / Na mírném ohni opékejte malé lívance 2–3 minuty z každé strany. / Ovoce prohřejte v hrnku a podávejte se skyrem.
+en: Blend cottage cheese, eggs, flour, baking powder and cinnamon until smooth. / Fry small pancakes over medium-low heat for 2–3 minutes per side. / Warm the berries and serve with the skyr.
+protein-banana-pancakes|breakfast|2|12|0|sweet|eggs|1|Banánové proteinové lívance|Banana protein pancakes|
+egg 4, banana 1, whey 40, skyr 100, strawberries 150, cinnamon, baking_powder, oil
+cs: Banán, vejce, protein, prášek do pečiva a skořici rozmixujte. / Opékejte malé lívance na mírném ohni 2 minuty z každé strany. / Podávejte se skyrem a jahodami.
+en: Blend banana, eggs, whey, baking powder and cinnamon. / Fry small pancakes on low heat for 2 minutes per side. / Serve with skyr and strawberries.
+baked-tvaroh-berries|breakfast|2|8|25|sweet|dairy|3|Zapečený tvaroh s ovocem|Baked curd cheese with berries|
+tvaroh 400, egg 2, semolina 20, berries 200, vanilla, sweetener
+cs: Troubu předehřejte na 180 °C. / Tvaroh smíchejte s vejci, krupicí, vanilkou a sladidlem. / Vlijte do malé mísy, poklaďte ovocem a pečte 25 minut.
+en: Heat the oven to 180 °C. / Mix the curd cheese with eggs, semolina, vanilla and sweetener. / Spread in a small dish, top with berries and bake for 25 minutes.
+chia-skyr-pots|breakfast|2|5|240|prep|dairy|3|Chia pudink se skyrem|Chia and skyr pots|
+skyr 400, chia 40, milk 150, whey 20, berries 150
+cs: Skyr, mléko, protein a chia rozmíchejte dohladka. / Po 10 minutách znovu promíchejte a dejte přes noc do lednice. / Podávejte s ovocem. Vydrží 3 dny.
+en: Stir skyr, milk, whey and chia until smooth. / Stir again after 10 minutes and chill overnight. / Serve with berries. Keeps for 3 days.
+smoked-salmon-wrap|breakfast|2|8|0|cold|fish|1|Tortilla s uzeným lososem a vejcem|Smoked salmon and egg wrap|
+smoked_salmon 120, egg 3, tortilla 2, light_cream_cheese 80, cucumber 0.5, dill 5, lemon 0.5
+cs: Vejce uvařte natvrdo a nakrájejte. / Tortilly potřete sýrem, posypte koprem a pokapejte citronem. / Poklaďte lososem, vejcem a okurkou a zaviňte.
+en: Hard-boil and slice the eggs. / Spread the tortillas with cream cheese, add dill and a squeeze of lemon. / Add salmon, egg and cucumber and roll up.
+cottage-savoury-bowl|breakfast|2|8|0|cold|dairy|1|Slaná miska s cottage a vejcem|Savoury cottage cheese bowl with egg|
+cottage 350, egg 3, cherry_tomato 150, cucumber 0.5, pumpkin_seeds 20, chives 5, salt
+cs: Vejce uvařte 7 minut naměkko. / Cottage rozdělte do misek, přidejte rajčata a okurku. / Navrch dejte vejce, semínka a pažitku.
+en: Boil the eggs for 7 minutes. / Divide the cottage cheese between bowls and add tomatoes and cucumber. / Top with egg, seeds and chives.
+egg-spread-tvaroh|breakfast|2|12|0|cold|eggs|2|Vajíčková pomazánka s tvarohem|Egg and curd cheese spread|
+egg 4, tvaroh 200, mustard 10, chives 10, bread 4, radish 100, salt
+cs: Vejce uvařte natvrdo 9 minut a nasekejte. / Smíchejte s tvarohem, hořčicí, pažitkou a solí. / Namažte na chléb a podávejte s ředkvičkami.
+en: Hard-boil the eggs for 9 minutes and chop. / Mix with curd cheese, mustard, chives and salt. / Spread on bread and serve with radishes.
+turkish-eggs|breakfast|2|12|0|warm|eggs|1|Turecká vejce na česnekovém skyru|Turkish eggs on garlic skyr|
+egg 4, skyr 300, garlic 1, butter 10, dill 5, bread 2, sweet_paprika, vinegar, salt
+cs: Skyr smíchejte s česnekem a solí a nechte ohřát na pokojovou teplotu. / Vejce pošírujte 3 minuty ve vodě s octem. / Máslo rozpusťte se sladkou paprikou. / Na skyr dejte vejce, přelijte máslem, posypte koprem a podávejte s chlebem.
+en: Mix the skyr with garlic and salt and let it lose its chill. / Poach the eggs for 3 minutes in water with vinegar. / Melt the butter with sweet paprika. / Put the eggs on the skyr, pour over the butter, add dill and serve with bread.
+scrambled-tofu-egg|breakfast|2|12|0|warm|tofu|1|Míchaná vejce s uzeným tofu|Scrambled eggs with smoked tofu|
+egg 4, smoked_tofu 180, spring_onion 2, tomato 2, bread 2, oil, salt
+cs: Tofu na kostičky opečte na oleji 4 minuty. / Přidejte cibulku a rozšlehaná vejce a míchejte, až ztuhnou. / Podávejte s rajčaty a chlebem.
+en: Fry the diced tofu in oil for 4 minutes. / Add spring onion and beaten eggs and stir until set. / Serve with tomatoes and bread.
+protein-french-toast|breakfast|2|12|0|sweet|eggs|1|Proteinový francouzský toast|Protein French toast|
+bread 4, egg 3, milk 100, whey 20, skyr 150, strawberries 150, cinnamon, oil
+cs: Vejce, mléko, protein a skořici rozšlehejte. / Chléb v těstíčku namočte z obou stran. / Opékejte 3 minuty z každé strany a podávejte se skyrem a jahodami.
+en: Whisk eggs, milk, whey and cinnamon. / Soak the bread on both sides. / Fry for 3 minutes per side and serve with skyr and strawberries.
+turkey-cheese-rolls|breakfast|2|7|0|cold|turkey|1|Krůtí rolky s krémovým sýrem|Turkey and cream cheese rolls|
+turkey_ham 200, light_cream_cheese 100, pepper 1, cucumber 1, bread 4, chives 5
+cs: Plátky šunky potřete krémovým sýrem s pažitkou. / Přidejte proužky papriky a okurky a zaviňte. / Podávejte s chlebem.
+en: Spread the turkey slices with cream cheese and chives. / Add strips of pepper and cucumber and roll up. / Serve with bread.
+sardine-spread|breakfast|2|8|0|cold|fish|2|Sardinková pomazánka|Sardine spread|
+sardines 180, tvaroh 120, spring_onion 2, lemon 0.5, mustard 10, bread 4, cucumber 1, salt
+cs: Sardinky rozmačkejte vidličkou s tvarohem, hořčicí a citronem. / Vmíchejte cibulku a dosolte. / Podávejte na chlebu s okurkou.
+en: Mash the sardines with curd cheese, mustard and lemon. / Stir in the spring onion and season. / Serve on bread with cucumber.
+strawberry-protein-shake-bowl|breakfast|2|5|0|sweet|dairy|1|Smoothie miska s jahodami|Strawberry smoothie bowl|
+skyr 300, whey 30, strawberries 300, banana 1, pumpkin_seeds 20, chia 10
+cs: Skyr, protein, jahody a půlku banánu rozmixujte dohusta. / Nalijte do misek. / Ozdobte zbylým banánem, dýňovými semínky a chia.
+en: Blend skyr, whey, strawberries and half the banana until thick. / Pour into bowls. / Top with the remaining banana, pumpkin seeds and chia.
+mushroom-cheese-toastie|breakfast|2|15|0|warm|eggs|1|Zapečený chléb s houbami a vejcem|Mushroom and egg cheese toast|
+bread 4, mushrooms 250, egg 3, eidam 80, turkey_ham 40, thyme, oil, salt
+cs: Houby opečte s tymiánem 6 minut. / Přidejte vejce a zlehka zamíchejte. / Rozdělte na chléb se šunkou, posypte sýrem a zapečte 4 minuty pod grilem.
+en: Fry the mushrooms with thyme for 6 minutes. / Add the eggs and stir lightly. / Pile onto the bread with the turkey ham, add cheese and grill for 4 minutes.
+tvaroh-crepes|breakfast|2|18|0|sweet|dairy|1|Palačinky s tvarohem|Crêpes with curd cheese filling|
+egg 3, milk 200, spelt_flour 80, tvaroh 250, strawberries 150, vanilla, sweetener, oil
+cs: Vejce, mléko a mouku rozmixujte na hladké těsto. / Usmažte 4 tenké palačinky. / Tvaroh smíchejte s vanilkou a sladidlem, naplňte palačinky a přidejte jahody.
+en: Blend eggs, milk and flour into a smooth batter. / Fry 4 thin crêpes. / Mix the curd cheese with vanilla and sweetener, fill the crêpes and add strawberries.
+halloumi-eggs|breakfast|2|12|0|warm|eggs|1|Volská oka s halloumi a rajčaty|Fried eggs with halloumi and tomatoes|
+egg 4, halloumi 130, cherry_tomato 250, spinach 80, bread 2, oil, salt
+cs: Plátky halloumi opečte 2 minuty z každé strany a odložte. / Na pánvi krátce opečte rajčata a nechte zavadnout špenát. / Usmažte vejce a podávejte s chlebem.
+en: Fry the halloumi slices for 2 minutes per side and set aside. / Blister the tomatoes and wilt the spinach in the pan. / Fry the eggs and serve with bread.
+apple-tvaroh-bake|breakfast|2|10|35|prep|dairy|3|Tvarohový nákyp s jablkem|Curd cheese and apple bake|
+tvaroh 375, egg 3, apple 2, semolina 40, cinnamon, vanilla, sweetener, baking_powder
+cs: Troubu předehřejte na 175 °C, jablka nastrouhejte. / Tvaroh smíchejte se žloutky, krupicí, práškem do pečiva, vanilkou a sladidlem. / Vmíchejte jablka a sníh z bílků, posypte skořicí a pečte 35 minut. Vydrží 3 dny.
+en: Heat the oven to 175 °C and grate the apples. / Mix the curd cheese with egg yolks, semolina, baking powder, vanilla and sweetener. / Fold in the apples and whisked egg whites, dust with cinnamon and bake for 35 minutes. Keeps for 3 days.
+breakfast-burrito|breakfast|2|15|0|prep|eggs|2|Snídaňové burrito s fazolemi|Breakfast burrito with beans|
+egg 4, tortilla 2, black_beans 150, eidam 50, turkey_ham 60, tomato 1, cumin, salt, oil
+cs: Fazole prohřejte s římským kmínem a trochu rozmačkejte. / Usmažte míchaná vejce. / Tortilly naplňte fazolemi, vejci, šunkou, sýrem a rajčetem a zabalte. / Opečte 2 minuty z každé strany, nebo schovejte do lednice na druhý den.
+en: Warm the beans with cumin and mash lightly. / Scramble the eggs. / Fill the tortillas with beans, eggs, turkey ham, cheese and tomato and wrap. / Toast for 2 minutes per side, or chill for the next day.
+tuna-egg-toast|breakfast|2|10|0|cold|fish|1|Chléb s tuňákem a vejcem|Tuna and egg open sandwich|
+tuna 130, egg 2, light_cream_cheese 60, bread 4, pickles 60, chives 5, lemon 0.5
+cs: Vejce uvařte natvrdo. / Tuňáka smíchejte s krémovým sýrem, nasekanými okurkami a citronem. / Namažte na chléb a poklaďte vejcem a pažitkou.
+en: Hard-boil the eggs. / Mix the tuna with cream cheese, chopped gherkins and lemon. / Spread on bread and top with egg and chives.
+feta-zucchini-fritters|breakfast|2|18|0|warm|eggs|2|Cuketové placičky s fetou|Courgette and feta fritters|
+zucchini 1, egg 4, feta 100, spelt_flour 60, skyr 200, dill 5, garlic 1, oil, salt
+cs: Cuketu nastrouhejte, osolte a vymačkejte. / Smíchejte s vejci, moukou, fetou a koprem. / Smažte malé placičky 3 minuty z každé strany. / Podávejte se skyrem s česnekem.
+en: Grate, salt and squeeze the courgette. / Mix with eggs, flour, feta and dill. / Fry small fritters for 3 minutes per side. / Serve with garlic skyr.
+cocoa-protein-pudding|breakfast|2|10|0|sweet|dairy|2|Kakaová krupicová kaše s proteinem|Cocoa semolina pudding with protein|
+milk 500, semolina 60, whey 40, skyr 100, cocoa 10, banana 1, cinnamon
+cs: Mléko přiveďte k varu, vsypte krupici a 4 minuty míchejte. / Stáhněte z ohně, nechte 2 minuty zchladnout a vmíchejte kakao, protein a skyr. / Podávejte s banánem a skořicí.
+en: Bring the milk to the boil, rain in the semolina and stir for 4 minutes. / Take off the heat, cool for 2 minutes and stir in cocoa, whey and skyr. / Serve with banana and cinnamon.
+bean-egg-skillet|breakfast|2|12|0|warm|legumes|1|Fazole v rajčatech s vejcem|Tomato beans with eggs|
+white_beans 240, egg 4, passata 200, onion 1, eidam 50, smoked_paprika, thyme, oil, salt
+cs: Cibuli osmahněte, přidejte uzenou papriku, tymián a passatu. / Přidejte fazole a 4 minuty vařte. / Rozklepněte vejce, posypte sýrem a pod pokličkou vařte 5 minut.
+en: Fry the onion, add smoked paprika, thyme and passata. / Add the beans and simmer for 4 minutes. / Crack in the eggs, add cheese and cook covered for 5 minutes.
+caprese-omelette|breakfast|2|10|0|warm|eggs|1|Omeleta caprese|Caprese omelette|
+egg 6, mozzarella 125, cherry_tomato 150, basil 5, oil, salt
+cs: Vejce rozšlehejte se solí a vlijte na pánev. / Když začnou tuhnout, přidejte rajčata a mozzarellu. / Přiklopte na 3 minuty a posypte bazalkou.
+en: Beat the eggs with salt and pour into the pan. / When they start to set, add tomatoes and mozzarella. / Cover for 3 minutes and finish with basil.
+mackerel-spread|breakfast|2|10|0|cold|fish|2|Pomazánka z uzené makrely|Smoked mackerel spread|
+mackerel 160, tvaroh 160, spring_onion 2, lemon 0.5, pickles 60, bread 4, salt
+cs: Makrelu zbavte kůže a kostí a natrhejte. / Smíchejte s tvarohem, okurkami, cibulkou a citronem. / Podávejte na chlebu.
+en: Skin, bone and flake the mackerel. / Mix with curd cheese, gherkins, spring onion and lemon. / Serve on bread.
+vanilla-curd-toast|breakfast|2|8|0|sweet|dairy|1|Chléb s vanilkovým tvarohem a ovocem|Vanilla curd toast with warm berries|
+bread 4, tvaroh 350, berries 200, pumpkin_seeds 15, honey 15, vanilla
+cs: Tvaroh vyšlehejte s vanilkou. / Ovoce prohřejte 3 minuty v kastrůlku. / Chléb opečte, namažte tvarohem a přidejte ovoce, semínka a med.
+en: Whip the curd cheese with vanilla. / Warm the berries in a small pan for 3 minutes. / Toast the bread, spread with curd and add berries, seeds and honey.
+apple-cinnamon-skyr-bowl|breakfast|2|10|0|sweet|dairy|1|Teplá jablka se skyrem a semínky|Warm apples with skyr and seeds|
+apple 2, skyr 500, pumpkin_seeds 25, butter 10, whey 10, cinnamon
+cs: Jablka na kostky opékejte na másle se skořicí 6 minut. / Skyr promíchejte s proteinem. / Rozdělte do misek, přidejte teplá jablka a semínka.
+en: Fry diced apples in butter with cinnamon for 6 minutes. / Stir the whey into the skyr. / Divide between bowls and add the warm apples and seeds.
+# --- dinners ---
+chicken-caesar-wrap|dinner|2|15|0|cold|chicken|1|Kuřecí caesar wrap|Chicken Caesar wrap|
+chicken_breast 280, tortilla 2, lettuce 0.5, parmesan 25, skyr 80, mustard 10, garlic 1, lemon 0.5, oil, salt
+cs: Kuřecí na nudličky osolte a opékejte 6 minut. / Skyr smíchejte s hořčicí, česnekem, citronem a parmazánem. / Tortilly naplňte salátem, masem a dresinkem a zabalte.
+en: Salt the chicken strips and fry for 6 minutes. / Mix skyr with mustard, garlic, lemon and parmesan. / Fill the tortillas with lettuce, chicken and dressing and wrap.
+tuna-white-bean-salad|dinner|2|10|0|cold|fish|2|Salát s tuňákem a bílými fazolemi|Tuna and white bean salad|
+tuna 240, white_beans 240, cherry_tomato 200, arugula 60, olives 40, spring_onion 2, lemon 1, parsley 10, oil, salt
+cs: Fazole propláchněte. / Smíchejte s tuňákem, rajčaty, olivami, cibulkou a petrželkou. / Ochuťte olejem, citronem a solí a podávejte na rukole.
+en: Rinse the beans. / Mix with tuna, tomatoes, olives, spring onion and parsley. / Dress with oil, lemon and salt and serve on rocket.
+turkey-quesadilla|dinner|2|15|0|warm|turkey|1|Krůtí quesadilla s fazolemi|Turkey and bean quesadilla|
+turkey_breast 200, tortilla 2, eidam 60, black_beans 120, pepper 1, skyr 80, cumin, smoked_paprika, oil, salt
+cs: Krůtí na kostičky opečte s paprikou a kořením 7 minut. / Přidejte fazole a prohřejte. / Směs se sýrem dejte na půlky tortill, přeložte a opečte 2 minuty z každé strany. / Podávejte se skyrem.
+en: Fry the diced turkey with pepper and spices for 7 minutes. / Add the beans and warm through. / Put the mix and cheese on half of each tortilla, fold and toast for 2 minutes per side. / Serve with skyr.
+salmon-cucumber-bowl|dinner|2|18|0|warm|fish|1|Sushi miska s lososem|Salmon sushi bowl|
+salmon 340, rice 100, edamame 80, cucumber 1, nori 1, soy_sauce 20, sesame 5, vinegar, oil
+cs: Uvařte rýži a ochuťte octem. / Lososa na kostky opékejte 5 minut, ke konci přidejte sójovou omáčku. / Edamame povařte 4 minuty. / Vše rozdělte do misek s okurkou, natrhanou nori a sezamem.
+en: Cook the rice and season with vinegar. / Fry the diced salmon for 5 minutes, adding the soy sauce at the end. / Boil the edamame for 4 minutes. / Divide into bowls with cucumber, torn nori and sesame.
+cottage-egg-salad-plate|dinner|2|12|0|cold|dairy|1|Cottage talíř s vejcem a krůtí šunkou|Cottage cheese plate with egg and turkey ham|
+cottage 300, egg 3, turkey_ham 120, cucumber 0.5, radish 100, bread 2, chives 5, salt
+cs: Vejce uvařte natvrdo 9 minut. / Cottage smíchejte s pažitkou a solí. / Na talíř dejte cottage, vejce, šunku, zeleninu a chléb.
+en: Hard-boil the eggs for 9 minutes. / Mix the cottage cheese with chives and salt. / Plate with eggs, turkey ham, vegetables and bread.
+beef-steak-salad|dinner|2|15|0|warm|beef|1|Salát s hovězím stripem a parmazánem|Steak salad with parmesan|
+beef_steak 330, arugula 100, cherry_tomato 200, parmesan 30, bread 2, lemon 0.5, oil, salt
+cs: Maso osolte a opékejte 2–3 minuty z každé strany, nechte 5 minut odpočinout. / Rukolu s rajčaty ochuťte olejem, citronem a solí. / Maso nakrájejte na plátky, dejte na salát a posypte parmazánem. Podávejte s chlebem.
+en: Salt the beef, fry for 2–3 minutes per side and rest for 5 minutes. / Dress the rocket and tomatoes with oil, lemon and salt. / Slice the beef onto the salad and top with parmesan. Serve with bread.
+tofu-noodle-stirfry|dinner|2|15|0|warm|tofu|1|Nudle s uzeným tofu a vejcem|Noodles with smoked tofu and egg|
+smoked_tofu 250, egg_noodles 90, egg 2, edamame 100, stirfry_veg 250, soy_sauce 40, garlic 1, oil
+cs: Uvařte nudle. / Tofu na kostky opečte dozlatova, přidejte zeleninu, edamame a česnek a 5 minut restujte. / Přidejte vejce a zamíchejte. / Vmíchejte nudle a sójovou omáčku.
+en: Cook the noodles. / Fry the diced tofu until golden, add vegetables, edamame and garlic and stir-fry for 5 minutes. / Add the eggs and scramble. / Toss in the noodles and soy sauce.
+garlic-shrimp-beans|dinner|2|12|0|warm|fish|1|Česnekové krevety s fazolemi|Garlic shrimp with white beans|
+shrimp 350, white_beans 240, garlic 4, cherry_tomato 200, parsley 10, lemon 0.5, bread 2, butter 10, oil, salt
+cs: Česnek krátce osmahněte na oleji a másle. / Přidejte krevety a 3 minuty opékejte dorůžova. / Přidejte fazole a rajčata a 4 minuty prohřívejte. / Dochuťte citronem a petrželkou, podávejte s chlebem.
+en: Briefly fry the garlic in oil and butter. / Add the shrimp and cook for 3 minutes until pink. / Add beans and tomatoes and warm for 4 minutes. / Finish with lemon and parsley and serve with bread.
+chicken-lentil-soup|dinner|2|10|20|prep|chicken|3|Čočková polévka s kuřecím|Lentil soup with chicken|
+red_lentils 120, chicken_breast 230, carrot 2, onion 1, garlic 2, tomato_paste 20, cumin, stock, lemon 0.5, oil, salt
+cs: Cibuli a mrkev osmahněte, přidejte česnek, římský kmín a protlak. / Přidejte propláchnutou čočku, kuřecí vcelku a 900 ml vývaru a vařte 20 minut. / Maso vyjměte a natrhejte, polévku rozmixujte. / Vraťte maso a dochuťte citronem.
+en: Fry onion and carrot, add garlic, cumin and tomato paste. / Add rinsed lentils, whole chicken and 900 ml stock and simmer for 20 minutes. / Take out and shred the chicken and blend the soup. / Return the chicken and sharpen with lemon.
+egg-drop-chicken-soup|dinner|2|15|0|warm|chicken|2|Rychlá asijská polévka s kuřecím a vejcem|Quick chicken egg drop soup|
+chicken_breast 250, egg 3, egg_noodles 60, corn 100, spring_onion 2, ginger 10, soy_sauce 20, starch 10, stock
+cs: 900 ml vývaru přiveďte k varu se zázvorem a kuřecím na tenké proužky, vařte 6 minut. / Přidejte nudle a kukuřici a vařte 4 minuty. / Zahustěte škrobem ve vodě a tenkým pramínkem vlijte rozšlehaná vejce. / Dochuťte sójovou omáčkou a posypte cibulkou.
+en: Bring 900 ml stock to the boil with ginger and thin chicken strips and simmer for 6 minutes. / Add noodles and corn and cook for 4 minutes. / Thicken with cornflour in water and pour in the beaten eggs in a thin stream. / Season with soy sauce and top with spring onion.
+turkey-lettuce-tacos|dinner|2|15|0|warm|turkey|1|Krůtí tacos v salátových listech|Turkey lettuce tacos|
+turkey_mince 350, lettuce 1, cheddar 40, tomato 2, corn 80, skyr 80, lime 0.5, cumin, smoked_paprika, oil, salt
+cs: Maso opékejte 7 minut s kořením a solí. / Přidejte kukuřici a prohřejte. / Plňte do salátových listů s rajčaty, čedarem, skyrem a limetkou.
+en: Fry the mince with spices and salt for 7 minutes. / Add the corn and warm through. / Spoon into lettuce leaves with tomatoes, cheddar, skyr and lime.
+cod-peas-mash|dinner|2|18|0|warm|fish|1|Treska s hráškovým pyré|Cod with pea mash|
+cod 380, peas 300, light_cream_cheese 60, butter 10, lemon 0.5, dill 5, oil, salt
+cs: Hrášek vařte 4 minuty a rozmixujte s krémovým sýrem a máslem. / Tresku osušte, osolte a opékejte 3–4 minuty z každé strany. / Podávejte s koprem a citronem.
+en: Boil the peas for 4 minutes and blend with cream cheese and butter. / Pat the cod dry, salt and fry for 3–4 minutes per side. / Serve with dill and lemon.
+pita-pizza-chicken|dinner|2|10|10|warm|chicken|1|Pita pizza s kuřecím|Pita pizza with chicken|
+pita 2, chicken_breast 200, mozzarella 125, passata 100, cherry_tomato 100, arugula 30, oregano, oil, salt
+cs: Troubu předehřejte na 220 °C. Kuřecí na malé kousky opečte 6 minut. / Pity potřete passatou s oreganem, přidejte maso, rajčata a mozzarellu. / Pečte 9 minut a posypte rukolou.
+en: Heat the oven to 220 °C. Fry small pieces of chicken for 6 minutes. / Spread the pitas with passata and oregano, add chicken, tomatoes and mozzarella. / Bake for 9 minutes and top with rocket.
+beetroot-turkey-salad|dinner|2|10|0|cold|turkey|1|Salát s řepou, fetou a krůtí šunkou|Beetroot, feta and turkey ham salad|
+beetroot 300, feta 100, turkey_ham 180, lentils_can 200, arugula 60, pumpkin_seeds 20, lemon 0.5, mustard 5, oil, salt
+cs: Řepu nakrájejte a smíchejte s čočkou. / Ochuťte olejem, citronem, hořčicí a solí. / Přidejte rukolu, natrhanou šunku, fetu a semínka.
+en: Slice the beetroot and mix with the lentils. / Dress with oil, lemon, mustard and salt. / Add rocket, torn turkey ham, feta and seeds.
+tuna-melt|dinner|2|12|0|warm|fish|1|Zapečený tuňákový chléb|Tuna melt|
+tuna 200, cottage 100, bread 4, eidam 50, spring_onion 2, pickles 50, tomato 1, mustard 10
+cs: Troubu rozpalte na gril. Tuňáka smíchejte s cottage, hořčicí, cibulkou a okurkami. / Rozdělte na chléb, přidejte rajče a sýr. / Zapečte 5 minut dozlatova.
+en: Heat the grill. Mix tuna with cottage cheese, mustard, spring onion and gherkins. / Pile onto bread and add tomato and cheese. / Grill for 5 minutes until golden.
+chicken-halloumi-salad|dinner|2|15|0|warm|chicken|1|Salát s halloumi a kuřecím|Halloumi and chicken salad|
+chicken_breast 230, halloumi 120, lettuce 1, cucumber 0.5, cherry_tomato 150, olives 30, lemon 0.5, oregano, oil, salt
+cs: Kuřecí na plátky ochuťte oreganem a opékejte 6 minut. / Na stejné pánvi opečte halloumi 2 minuty z každé strany. / Smíchejte zeleninu s olejem a citronem a navrch dejte maso a sýr.
+en: Season sliced chicken with oregano and fry for 6 minutes. / Fry the halloumi in the same pan for 2 minutes per side. / Dress the vegetables with oil and lemon and top with chicken and cheese.
+miso-salmon-soup|dinner|2|15|0|warm|fish|1|Miso polévka s lososem a tofu|Miso soup with salmon and tofu|
+salmon 260, tofu 180, miso 40, mushrooms 150, spring_onion 2, spinach 60, rice_noodles 40
+cs: V 900 ml vody vařte houby a nudle 4 minuty. / Přidejte lososa a tofu na kostky a táhněte pod bodem varu 5 minut. / Stáhněte z ohně, rozmíchejte miso a přidejte špenát a cibulku.
+en: Simmer mushrooms and noodles in 900 ml water for 4 minutes. / Add cubed salmon and tofu and poach just below a simmer for 5 minutes. / Take off the heat, stir in the miso and add spinach and spring onion.
+smoked-mackerel-salad|dinner|2|10|0|cold|fish|1|Salát s uzenou makrelou, čočkou a vejcem|Smoked mackerel, lentil and egg salad|
+mackerel 220, lentils_can 240, egg 2, radish 100, arugula 60, spring_onion 2, mustard 10, lemon 0.5, skyr 60, salt
+cs: Vejce uvařte natvrdo. / Makrelu zbavte kůže a kostí a natrhejte. / Čočku smíchejte se zeleninou, skyrem, hořčicí a citronem. / Navrch dejte makrelu a vejce.
+en: Hard-boil the eggs. / Skin, bone and flake the mackerel. / Mix lentils and vegetables with skyr, mustard and lemon. / Top with mackerel and egg.
+beef-stirfry-cabbage|dinner|2|15|0|warm|beef|2|Mleté hovězí se zelím (vajíčkový závitek v misce)|Egg roll in a bowl with beef|
+beef_mince 330, cabbage 400, carrot 1, egg 2, spring_onion 2, ginger 10, garlic 2, soy_sauce 30, sesame 5, oil
+cs: Maso opečte dohněda, přidejte zázvor a česnek. / Přidejte nakrouhané zelí a mrkev a 6 minut restujte. / Vmíchejte sójovou omáčku a posypte cibulkou a sezamem. / Podávejte s volským okem.
+en: Brown the mince, then add ginger and garlic. / Add shredded cabbage and carrot and stir-fry for 6 minutes. / Stir in soy sauce and top with spring onion and sesame. / Serve with a fried egg.
+chicken-cottage-potato|dinner|2|10|50|warm|chicken|1|Pečený batát s cottage a kuřecím|Baked sweet potato with cottage cheese and chicken|
+sweet_potato 500, chicken_breast 200, cottage 250, spring_onion 2, smoked_paprika, oil, salt
+cs: Batáty propíchejte a pečte 50 minut při 200 °C (v mikrovlnce asi 10 minut). / Kuřecí na kostky s uzenou paprikou opékejte 7 minut. / Batáty rozkrojte a naplňte cottage, masem a cibulkou.
+en: Prick the sweet potatoes and bake for 50 minutes at 200 °C (about 10 minutes in a microwave). / Fry diced chicken with smoked paprika for 7 minutes. / Split the potatoes and fill with cottage cheese, chicken and spring onion.
+turkey-zucchini-boats|dinner|2|12|20|warm|turkey|2|Cuketové lodičky s krůtím|Turkey-stuffed courgette boats|
+zucchini 2, turkey_mince 300, passata 150, mozzarella 100, garlic 1, oregano, oil, salt
+cs: Cukety rozpulte a vydlabejte. / Maso opečte s dužinou, česnekem a oreganem, přidejte passatu. / Naplňte cukety, posypte mozzarellou a pečte 20 minut při 200 °C.
+en: Halve the courgettes and scoop them out. / Fry the mince with the flesh, garlic and oregano, then add the passata. / Fill the courgettes, top with mozzarella and bake for 20 minutes at 200 °C.
+broccoli-frittata|dinner|2|10|15|prep|eggs|3|Frittata s brokolicí a krůtí šunkou|Broccoli and turkey ham frittata|
+egg 6, cottage 150, broccoli 250, turkey_ham 100, eidam 30, oil, salt
+cs: Troubu předehřejte na 190 °C. Brokolici na malé růžičky opékejte 5 minut s trochou vody. / Vejce rozšlehejte s cottage, přidejte šunku a sýr. / Vlijte na brokolici a pečte 15 minut.
+en: Heat the oven to 190 °C. Fry small broccoli florets with a splash of water for 5 minutes. / Beat the eggs with cottage cheese and add turkey ham and cheese. / Pour over the broccoli and bake for 15 minutes.
+chicken-hummus-plate|dinner|2|15|0|cold|chicken|2|Kuřecí talíř s domácím hummusem|Chicken plate with homemade hummus|
+chicken_breast 260, chickpeas 240, tahini 25, lemon 1, garlic 1, cucumber 1, pepper 1, pita 1, cumin, oil, salt
+cs: Cizrnu rozmixujte s tahini, citronem, česnekem, římským kmínem a trochou vody. / Kuřecí na plátky osolte a opékejte 6 minut. / Podávejte hummus s masem, zeleninou a pitou.
+en: Blend the chickpeas with tahini, lemon, garlic, cumin and a little water. / Salt the sliced chicken and fry for 6 minutes. / Serve the hummus with chicken, vegetables and pita.
+sardine-potato-salad|dinner|2|18|0|warm|fish|2|Teplý bramborový salát se sardinkami|Warm potato salad with sardines and eggs|
+sardines 220, potato 350, egg 3, green_beans 150, spring_onion 2, mustard 15, lemon 0.5, oil, salt
+cs: Brambory na kostky vařte 12 minut, posledních 5 minut přidejte fazolky. / Vejce uvařte natvrdo. / Smíchejte olej, hořčici a citron a přelijte teplou zeleninu. / Přidejte sardinky, vejce a cibulku.
+en: Boil diced potatoes for 12 minutes, adding the beans for the last 5. / Hard-boil the eggs. / Mix oil, mustard and lemon and pour over the warm vegetables. / Add sardines, eggs and spring onion.
+chicken-avocado-toast|dinner|2|15|0|warm|chicken|1|Chléb s avokádem, kuřecím a vejcem|Avocado toast with chicken and egg|
+bread 4, avocado 1, chicken_breast 220, egg 2, lemon 0.5, cherry_tomato 100, oil, salt
+cs: Kuřecí na tenké plátky opékejte 6 minut. / Avokádo rozmačkejte s citronem a solí. / Vejce usmažte nebo pošírujte. / Na opečený chléb dejte avokádo, maso, rajčata a vejce.
+en: Fry thin slices of chicken for 6 minutes. / Mash the avocado with lemon and salt. / Fry or poach the eggs. / Pile avocado, chicken, tomatoes and egg on toasted bread.
+turkey-soup-beans|dinner|2|10|20|prep|turkey|3|Fazolová polévka s krůtím a zelím|Turkey, bean and cabbage soup|
+turkey_breast 270, white_beans 240, cabbage 200, carrot 1, onion 1, tomato_paste 20, sweet_paprika, marjoram, stock, oil, salt
+cs: Cibuli a mrkev osmahněte, přidejte krůtí na kostky a opečte. / Přidejte sladkou papriku, protlak, zelí a 900 ml vývaru a vařte 15 minut. / Přidejte fazole a majoránku a vařte ještě 5 minut.
+en: Fry onion and carrot, add the diced turkey and brown it. / Add sweet paprika, tomato paste, cabbage and 900 ml stock and simmer for 15 minutes. / Add beans and marjoram and cook for another 5 minutes.
+salmon-egg-roll|dinner|2|18|0|cold|eggs|2|Vaječná roláda s lososem a špenátem|Egg roll-up with smoked salmon and spinach|
+egg 5, smoked_salmon 130, light_cream_cheese 100, spinach 80, skyr 100, dill 5, oil, salt
+cs: Vejce rozšlehejte se skyrem a solí a upečte tenkou omeletu na plechu, 10 minut při 190 °C. / Nechte chvíli zchladnout a potřete krémovým sýrem s koprem. / Poklaďte špenátem a lososem, zaviňte a nakrájejte.
+en: Beat eggs with skyr and salt and bake as a thin sheet for 10 minutes at 190 °C. / Cool briefly and spread with cream cheese and dill. / Add spinach and salmon, roll up and slice.
+cottage-pasta-tuna|dinner|2|15|0|warm|fish|2|Krémové těstoviny s cottage a tuňákem|Creamy cottage cheese pasta with tuna|
+pasta 120, cottage 200, tuna 160, peas 100, lemon 0.5, garlic 1, parsley 5, salt
+cs: Uvařte těstoviny, poslední 3 minuty s hráškem. / Cottage rozmixujte s česnekem, citronem a trochou vody z těstovin. / Smíchejte s těstovinami a tuňákem a posypte petrželkou.
+en: Cook the pasta, adding the peas for the last 3 minutes. / Blend the cottage cheese with garlic, lemon and a splash of pasta water. / Toss with pasta and tuna and finish with parsley.
+chicken-greek-pita|dinner|2|15|0|warm|chicken|1|Pita gyros s kuřecím|Chicken gyros pita|
+chicken_thigh 300, pita 2, skyr 150, cucumber 0.5, tomato 1, onion 0.5, garlic 1, oregano, sweet_paprika, oil, salt
+cs: Kuřecí na proužky ochuťte oreganem, paprikou a solí a opékejte 8 minut. / Skyr smíchejte s nastrouhanou okurkou a česnekem. / Pitu nahřejte a naplňte masem, zeleninou a omáčkou.
+en: Season chicken strips with oregano, paprika and salt and fry for 8 minutes. / Mix skyr with grated cucumber and garlic. / Warm the pitas and fill with chicken, vegetables and sauce.
+# --- snacks ---
+skyr-berry-whip|snack|2|5|0|sweet|dairy|1|Skyrová pěna s lesním ovocem|Skyr berry whip|
+skyr 300, berries 200, vanilla, sweetener
+cs: Mražené ovoce a skyr rozmixujte s vanilkou a sladidlem. / Podávejte hned jako zmrzlinu.
+en: Blend frozen berries and skyr with vanilla and sweetener. / Serve at once, like soft ice cream.
+protein-hot-chocolate|snack|2|5|0|sweet|dairy|1|Proteinové kakao|Protein hot cocoa|
+milk 500, whey 25, cocoa 15, cinnamon
+cs: Mléko ohřejte, ale nevařte. / Rozmixujte s proteinem, kakaem a skořicí.
+en: Heat the milk without boiling it. / Blend with whey, cocoa and cinnamon.
+tvaroh-chocolate-mousse|snack|2|8|0|sweet|dairy|2|Čokoládový tvarohový krém|Chocolate curd mousse|
+tvaroh 250, cocoa 15, dark_chocolate 15, milk 40, sweetener, vanilla
+cs: Tvaroh, kakao, mléko, vanilku a sladidlo rozmixujte do krému. / Posypte nastrouhanou čokoládou.
+en: Blend curd cheese, cocoa, milk, vanilla and sweetener until creamy. / Top with grated chocolate.
+turkey-cucumber-bites|snack|2|7|0|cold|turkey|1|Okurkové jednohubky s krůtí šunkou|Cucumber and turkey ham bites|
+cucumber 1, turkey_ham 130, light_cream_cheese 60, chives 5
+cs: Okurku nakrájejte na silnější kolečka. / Potřete krémovým sýrem, přidejte složenou šunku a pažitku.
+en: Cut the cucumber into thick slices. / Spread with cream cheese and add folded turkey ham and chives.
+edamame-lemon-salt|snack|2|7|0|warm|legumes|1|Edamame s citronem a solí|Edamame with lemon and salt|
+edamame 280, lemon 0.5, salt
+cs: Edamame vařte 4–5 minut v osolené vodě. / Slijte, pokapejte citronem a osolte.
+en: Boil the edamame in salted water for 4–5 minutes. / Drain, squeeze over lemon and salt.
+deviled-eggs-skyr|snack|2|12|0|cold|eggs|2|Plněná vejce se skyrem|Devilled eggs with skyr|
+egg 4, skyr 50, mustard 10, chives 5, sweet_paprika, salt
+cs: Vejce uvařte natvrdo a rozpulte. / Žloutky rozmačkejte se skyrem, hořčicí a solí. / Naplňte bílky a posypte paprikou a pažitkou.
+en: Hard-boil and halve the eggs. / Mash the yolks with skyr, mustard and salt. / Fill the whites and top with sweet paprika and chives.
+protein-balls|snack|4|15|30|prep|dairy|3|Tvarohové kuličky s kakaem|Cocoa curd balls|
+tvaroh 250, whey 40, rice_cakes 6, cocoa 15, honey 15
+cs: Rýžové chlebíčky rozdrťte v mixéru. / Smíchejte s tvarohem, proteinem, medem a polovinou kakaa. / Vytvarujte 12 kuliček, obalte ve zbylém kakau a dejte na 30 minut do lednice.
+en: Crush the rice cakes in a blender. / Mix with curd cheese, whey, honey and half the cocoa. / Roll 12 balls, coat in the remaining cocoa and chill for 30 minutes.
+tuna-rice-cakes|snack|2|6|0|cold|fish|1|Rýžové chlebíčky s tuňákem|Rice cakes with tuna|
+tuna 100, light_cream_cheese 60, rice_cakes 4, pickles 30, lemon 0.5
+cs: Tuňáka smíchejte s krémovým sýrem, okurkou a citronem. / Namažte na chlebíčky těsně před jídlem.
+en: Mix the tuna with cream cheese, gherkin and lemon. / Spread on the rice cakes just before eating.
+baked-cottage-crisps|snack|2|5|30|warm|dairy|1|Křupavé cottage chipsy s parmazánem|Crispy cottage cheese crisps|
+cottage 200, parmesan 30, smoked_paprika
+cs: Cottage rozetřete na pečicí papír do placiček, posypte parmazánem a paprikou. / Pečte 30 minut při 190 °C dokřupava, nechte vychladnout.
+en: Spread cottage cheese in small rounds on baking paper and add parmesan and smoked paprika. / Bake for 30 minutes at 190 °C until crisp and let cool.
+strawberry-milkshake|snack|2|5|0|sweet|dairy|1|Jahodový proteinový koktejl|Strawberry protein shake|
+milk 400, whey 25, strawberries 200
+cs: Vše rozmixujte dohladka. / Podávejte vychlazené.
+en: Blend everything until smooth. / Serve cold.
+caprese-skewers|snack|2|6|0|cold|dairy|1|Caprese špízy s krůtí šunkou|Caprese skewers with turkey ham|
+mozzarella 125, cherry_tomato 150, turkey_ham 60, basil 5, salt
+cs: Mozzarellu nakrájejte na kostky. / Na špejle střídejte mozzarellu, rajčata, šunku a bazalku a osolte.
+en: Cube the mozzarella. / Thread mozzarella, tomatoes, turkey ham and basil on sticks and season.
+beef-jerky-apple|snack|2|3|0|cold|beef|1|Jerky s jablkem a sýrem|Beef jerky with apple and cheese|
+beef_jerky 40, eidam 50, apple 2
+cs: Jablka a sýr nakrájejte na plátky. / Podávejte s jerky.
+en: Slice the apples and cheese. / Serve with the jerky.
+skyr-dip-veg|snack|2|7|0|cold|dairy|2|Zelenina s bylinkovým skyrem|Vegetables with herby skyr dip|
+skyr 250, cottage 100, carrot 2, cucumber 0.5, pepper 1, dill 5, garlic 1, salt
+cs: Skyr smíchejte s cottage, koprem, česnekem a solí. / Zeleninu nakrájejte na hranolky a namáčejte.
+en: Mix skyr with cottage cheese, dill, garlic and salt. / Cut the vegetables into sticks for dipping.
+mini-cheesecakes|snack|6|10|25|prep|dairy|3|Mini proteinové cheesecaky|Mini protein cheesecakes|
+tvaroh 500, skyr 200, egg 2, whey 25, vanilla, lemon 0.5, sweetener, berries 100
+cs: Troubu předehřejte na 160 °C. / Vše kromě ovoce rozmixujte a nalijte do 6 formiček. / Pečte 25 minut, nechte vychladnout a podávejte s ovocem.
+en: Heat the oven to 160 °C. / Blend everything except the berries and pour into 6 moulds. / Bake for 25 minutes, cool and serve with the berries.
+frozen-skyr-bark|snack|4|8|180|prep|dairy|3|Mražený skyr s jahodami|Frozen skyr bark|
+skyr 450, whey 20, strawberries 150, dark_chocolate 20, honey 15
+cs: Skyr smíchejte s proteinem a medem a rozetřete na papír v tenké vrstvě. / Posypte jahodami a čokoládou a na 3 hodiny zmrazte. / Nalámejte na kousky.
+en: Mix skyr with whey and honey and spread thinly on baking paper. / Top with strawberries and chocolate and freeze for 3 hours. / Break into pieces.
+smoked-tofu-cubes|snack|2|10|0|warm|tofu|2|Křupavé uzené tofu se sezamem|Crispy smoked tofu with sesame|
+smoked_tofu 200, soy_sauce 10, sesame 5, oil
+cs: Tofu na kostky opékejte 7 minut dokřupava. / Zakápněte sójovou omáčkou a posypte sezamem.
+en: Fry the diced tofu for 7 minutes until crisp. / Splash with soy sauce and sprinkle with sesame.
+salmon-cucumber-rolls|snack|2|7|0|cold|fish|1|Lososové rolky s krémovým sýrem|Smoked salmon rolls|
+smoked_salmon 120, light_cream_cheese 80, cucumber 0.5, dill 5, lemon 0.5
+cs: Plátky lososa potřete krémovým sýrem s koprem. / Přidejte proužek okurky, zaviňte a pokapejte citronem.
+en: Spread the salmon slices with cream cheese and dill. / Add a strip of cucumber, roll up and squeeze over lemon.
+apple-tvaroh-dip|snack|2|5|0|sweet|dairy|1|Jablka se skořicovým tvarohem|Apple with cinnamon curd dip|
+apple 2, tvaroh 250, milk 30, cinnamon, sweetener
+cs: Tvaroh vyšlehejte s mlékem, skořicí a sladidlem. / Jablka nakrájejte na měsíčky a namáčejte.
+en: Whip the curd cheese with milk, cinnamon and sweetener. / Cut the apples into wedges for dipping.
+chicken-mini-wraps|snack|2|10|0|cold|chicken|1|Mini kuřecí rolky v salátu|Mini chicken lettuce rolls|
+chicken_breast 140, lettuce 0.5, light_cream_cheese 40, pepper 0.5, oil, salt
+cs: Kuřecí na proužky osolte a opékejte 6 minut. / Salátové listy potřete sýrem, přidejte maso a papriku a zaviňte.
+en: Salt chicken strips and fry for 6 minutes. / Spread lettuce leaves with cream cheese, add chicken and pepper and roll up.
+cottage-berry-cup|snack|2|4|0|sweet|dairy|1|Cottage s jahodami a semínky|Cottage cheese with strawberries and seeds|
+cottage 250, strawberries 200, pumpkin_seeds 15, honey 10
+cs: Cottage rozdělte do misek. / Přidejte jahody, semínka a med.
+en: Divide the cottage cheese between bowls. / Add strawberries, seeds and honey.
+# --- added later ---
+chicken-cauliflower-rice|dinner|2|18|0|warm|chicken|2|Květáková „rýže“ s kuřecím a vejcem|Chicken and egg cauliflower fried rice|
+cauliflower 500, chicken_breast 240, egg 3, peas 100, carrot 1, garlic 2, soy_sauce 30, spring_onion 2, oil
+cs: Květák rozmixujte na drobno. / Kuřecí na kostky opékejte 6 minut a odložte. / Osmahněte mrkev, česnek a květák 5 minut, přidejte hrášek a vejce a míchejte. / Vraťte maso a dochuťte sójovou omáčkou a cibulkou.
+en: Pulse the cauliflower into fine crumbs. / Fry the diced chicken for 6 minutes and set aside. / Fry carrot, garlic and cauliflower for 5 minutes, add peas and eggs and stir. / Return the chicken and finish with soy sauce and spring onion.
