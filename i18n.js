@@ -1,6 +1,10 @@
 const TXT = {
   cs: {
-    app: 'Co uvařit', today: 'Dnes', recipes: 'Recepty', shop: 'Nákup', history: 'Historie', settings: 'Nastavení',
+    app: 'Co uvařit', today: 'Dnes', plan: 'Plán', planPick: 'Vybrat jídla', planBuy: 'Co chybí doma?',
+    planEmpty: 'Zatím nic naplánovaného. Vyberte pár jídel na další dny a aplikace z nich udělá jeden nákup.', planAdd: 'Vybrat další jídla', planShop: 'Připravit nákup',
+    planHas: 'Suroviny jsou na nákupním seznamu', planFirst: 'Uvařit nejdřív', planDone: 'Hotovo', planTo: 'Přidat do plánu', planOut: 'Odebrat z plánu', planned: 'V plánu',
+    planBuyInfo: 'Klepněte na to, co už doma máte. Zbytek se přidá na nákupní seznam.', planHome: 'máme doma', planToShop: 'Přidat na nákup: {n}', planNone: 'Nic nechybí', planMore: 'Ukázat další', planPantry: 'Zkontrolujte také spíž',
+    planToday: 'V plánu: {x}', cnt_breakfast: 'Snídaně', cnt_lunch: 'Obědy', cnt_dinner: 'Večeře', cnt_snack: 'Svačiny', planDays: 'obědy vydrží na {n} d.', recipes: 'Recepty', shop: 'Nákup', history: 'Historie', settings: 'Nastavení',
     breakfast: 'Snídaně', lunch: 'Oběd', dinner: 'Večeře', snack: 'Svačina',
     czech: 'Česká', med: 'Středomořská', asian: 'Asijská', mex: 'Mexická a americká', warm: 'Teplé slané', cold: 'Studené slané', sweet: 'Sladké', prep: 'Připravíte předem',
     protein: 'bílkovin', perPortion: 'na porci', work: 'min práce', hands: 'min čekání', cost1: 'levné', cost2: 'střední cena', cost3: 'dražší', kcal: 'kcal',
@@ -26,7 +30,11 @@ const TXT = {
     s_ok: 'Uloženo', s_wait: 'Ukládám…', s_off: 'Offline, uloží se později', s_token: 'Nastavte token', s_bad: 'Token nefunguje', s_err: 'Uložení se nepovedlo', loadErr: 'Recepty se nepodařilo načíst. Zkontrolujte připojení a otevřete aplikaci znovu.', back: 'Zpět', notFound: 'Recept nenalezen', pc: 'ks',
   },
   en: {
-    app: 'What to cook', today: 'Today', recipes: 'Recipes', shop: 'Shopping', history: 'History', settings: 'Settings',
+    app: 'What to cook', today: 'Today', plan: 'Plan', planPick: 'Pick meals', planBuy: 'What is missing?',
+    planEmpty: 'Nothing planned yet. Pick a few meals for the next days and the app turns them into one shopping list.', planAdd: 'Pick more meals', planShop: 'Prepare shopping',
+    planHas: 'Ingredients are on the shopping list', planFirst: 'Cook first', planDone: 'Done', planTo: 'Add to plan', planOut: 'Remove from plan', planned: 'Planned',
+    planBuyInfo: 'Tap what you already have at home. The rest goes to the shopping list.', planHome: 'have it', planToShop: 'Add to shopping: {n}', planNone: 'Nothing is missing', planMore: 'Show more', planPantry: 'Check the pantry too',
+    planToday: 'Planned: {x}', cnt_breakfast: 'Breakfasts', cnt_lunch: 'Lunches', cnt_dinner: 'Dinners', cnt_snack: 'Snacks', planDays: 'lunches last {n} days', recipes: 'Recipes', shop: 'Shopping', history: 'History', settings: 'Settings',
     breakfast: 'Breakfast', lunch: 'Lunch', dinner: 'Dinner', snack: 'Snack',
     czech: 'Czech', med: 'Mediterranean', asian: 'Asian', mex: 'Mexican and American', warm: 'Warm savoury', cold: 'Cold savoury', sweet: 'Sweet', prep: 'Make ahead',
     protein: 'protein', perPortion: 'per portion', work: 'min of work', hands: 'min waiting', cost1: 'cheap', cost2: 'medium cost', cost3: 'expensive', kcal: 'kcal',

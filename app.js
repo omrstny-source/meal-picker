@@ -4,6 +4,7 @@ const MEALS = ['breakfast', 'lunch', 'dinner', 'snack'];
 const AISLES = ['meat', 'fish', 'dairy', 'veg', 'frozen', 'can', 'dry', 'bakery', 'other'];
 const ICON = {
   today: '<path d="M4 11h16M6 11a6 6 0 0 0 12 0M5 20h14M9 4v3M12 3v4M15 4v3"/>',
+  plan: '<path d="M9 6h11M9 12h11M9 18h11M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/>',
   recipes: '<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM9 9h6M9 13h6"/>',
   shop: '<path d="M4 8h16l-2 12H6zM8 8a4 4 0 0 1 8 0"/>',
   history: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/>',
@@ -21,9 +22,9 @@ const store = {
 let lang = store.get('lang', navigator.language.startsWith('en') ? 'en' : 'cs');
 let who = store.get('who', null), token = store.get('token', '');
 let base = store.get('base', emptyState()), pending = store.get('pending', []);
-let state = pending.reduce(applyOp, base);
+let state = pending.reduce(applyOp, { ...emptyState(), ...base });
 let DB = { recipes: [], ingredients: {} }, loadFailed = false;
-let ui = { meal: guessMeal(), have: [], skip: [], filter: 'all', q: '', portions: {} };
+let ui = { meal: guessMeal(), have: [], skip: [], filter: 'all', q: '', portions: {}, offer: null, home: [] };
 let syncing = null, syncState = '';
 
 const t = (k, v = {}) => (TXT[lang][k] ?? k).replace(/\{(\w)\}/g, (_, x) => v[x]);
@@ -34,6 +35,8 @@ const recipes = () => [...DB.recipes, ...state.own.filter(o => !DB.recipes.some(
   id: o.id, meal: o.meal, cs: o.name, en: o.name, pending: true, own: o, ing: [], portions: o.meal === 'lunch' ? 4 : 2, cost: 2, flags: '' }))];
 const find = id => recipes().find(r => r.id === id);
 const ingName = id => DB.ingredients[id]?.[lang] ?? id;
+const planOf = id => state.plan.find(p => p.rid === id);
+const portionsOf = r => ui.portions[r.id] ?? planOf(r.id)?.portions ?? r.portions;
 const svg = n => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[n]}</svg>`;
 const seg = (act, opts, cur) => `<div class="seg" role="group">${opts.map(([v, l]) => `<button type="button" data-act="${act}" data-v="${v}" aria-pressed="${v === cur}">${l}</button>`).join('')}</div>`;
 
@@ -75,7 +78,7 @@ async function doSync() {
       base = next; pending = pending.slice(sent.length);
       store.set('base', base); store.set('pending', pending);
       const before = JSON.stringify(state);
-      state = pending.reduce(applyOp, base);
+      state = pending.reduce(applyOp, { ...emptyState(), ...base });
       if (JSON.stringify(state) !== before && !$('#sheet').open && !/INPUT|TEXTAREA/.test(document.activeElement?.tagName)) render();
       if (pending.length && token) continue;
       return setSync(pending.length || !token ? 'token' : sent.length ? 'ok' : syncState === 'ok' ? 'ok' : '');
@@ -101,6 +104,7 @@ function card(r, why = '') {
 function vToday() {
   const picks = suggest(recipes(), state, { meal: ui.meal, today: today(), have: ui.have, skip: ui.skip });
   ui.shown = picks.map(p => p.id);
+  const plannedNow = state.plan.map(p => find(p.rid)).filter(r => r?.meal === ui.meal).map(r => r[lang]);
   const cov = covered(recipes(), state, today());
   const unrated = who ? state.cooks.filter(c => !c.ratings?.[who] && daysBetween(c.date, today()) < 10 && find(c.rid)).slice(-3).reverse() : [];
   const why = p => p.reason === 'fridge'
@@ -109,6 +113,7 @@ function vToday() {
   return `${seg('meal', MEALS.map(m => [m, t(m)]), ui.meal)}
   <div class="stack">
     ${cov && ui.meal === 'lunch' ? `<p class="note">${esc(t('covered', { x: cov.r[lang] }))}, ${t(cov.left ? 'coveredMore' : 'coveredLast')}.</p>` : ''}
+    ${plannedNow.length ? `<a class="note" href="#/plan">${esc(t('planToday', { x: plannedNow.join(', ') }))}</a>` : ''}
     ${picks.map(p => card(find(p.id), why(p))).join('') || `<p class="empty">${t('none')}</p>`}
     <button class="btn alt" data-act="${picks.length ? 'more' : 'restart'}">${t(picks.length ? 'more' : 'restart')}</button>
   </div>
@@ -117,6 +122,53 @@ function vToday() {
   <div class="stack"><div class="chips" id="sug"></div>
   <div class="chips">${ui.have.map(h => `<button class="chip on" data-act="unhave" data-v="${h}">${esc(ingName(h))} ×</button>`).join('')}</div></div>
   ${unrated.length ? `<h3>${t('rateWait')}</h3><div class="stack">${unrated.map(c => `<div class="hist row"><div style="flex:1"><b>${esc(find(c.rid)[lang])}</b><p class="meta">${niceDate(c.date)}</p></div><button class="link" data-act="rate" data-v="${esc(c.id)}">${t('rate')}</button></div>`).join('')}</div>` : ''}`;
+}
+function planSummary() {
+  const meals = state.plan.map(p => ({ p, r: find(p.rid) })).filter(x => x.r);
+  const days = meals.filter(x => x.r.meal === 'lunch').reduce((n, x) => n + lunchDays(x.r, x.p.portions), 0);
+  return MEALS.map(m => [m, meals.filter(x => x.r.meal === m).length]).filter(([, n]) => n)
+    .map(([m, n]) => `${t('cnt_' + m)}: ${n}`).concat(days ? t('planDays', { n: days }) : []).join(', ');
+}
+function vPlan() {
+  const { b } = route();
+  if (b === 'pick') return vPlanPick();
+  if (b === 'buy') return vPlanBuy();
+  const items = state.plan.map(p => ({ p, r: find(p.rid) })).filter(x => x.r);
+  if (!items.length) return `<p class="empty">${t('planEmpty')}</p><a class="btn" href="#/plan/pick">${t('planPick')}</a>`;
+  return `<p class="meta">${planSummary()}</p>
+  <div class="stack">${items.some(x => !x.p.bought) ? `<a class="btn" href="#/plan/buy">${t('planShop')}</a>` : ''}<a class="btn alt" href="#/plan/pick">${t('planAdd')}</a></div>
+  ${MEALS.map(m => {
+    const x = items.filter(x => x.r.meal === m).sort((a, b) => urgency(a.r, DB.ingredients) - urgency(b.r, DB.ingredients));
+    return x.length ? `<h3>${t(m)}</h3><div class="stack">${x.map(({ p, r }) => `<div>${card(r,
+      [urgency(r, DB.ingredients) === 0 && t('planFirst'), p.bought && t('planHas')].filter(Boolean).join('. '))}
+      <button class="link red" data-act="unplan" data-v="${esc(r.id)}">${t('planOut')}</button></div>`).join('')}</div>` : '';
+  }).join('')}`;
+}
+function vPlanPick() {
+  // The offer stays put while you tap, so nothing moves under your finger.
+  if (ui.offer?.meal !== ui.meal) ui.offer = { meal: ui.meal, seen: [], ids: offerMeals([]) };
+  return `${seg('meal', MEALS.map(m => [m, t(m)]), ui.meal)}
+  <div class="stack">${ui.offer.ids.map(find).filter(Boolean).map(r => {
+    const on = !!planOf(r.id);
+    return `<div class="card"><a href="#/r/${esc(r.id)}" class="plainlink"><h2>${esc(r[lang])}</h2><p class="meta">${timeText(r)}, ${t('cost' + cost(r))}</p></a>
+      <div class="prot">${r.protein} g<small>${t('protein')}</small></div>
+      <button class="btn why ${on ? '' : 'alt'}" data-act="planToggle" data-v="${esc(r.id)}" aria-pressed="${on}">${on ? '✓ ' + t('planned') : t('planTo')}</button></div>`;
+  }).join('') || `<p class="empty">${t('none')}</p>`}
+  <button class="btn alt" data-act="${ui.offer.ids.length ? 'offerMore' : 'offerRestart'}">${t(ui.offer.ids.length ? 'planMore' : 'restart')}</button></div>
+  <div class="bar"><span>${planSummary()}</span><a class="btn" href="#/plan">${t('planDone')}</a></div>`;
+}
+const offerMeals = skip => suggest(recipes(), state, { meal: ui.meal, today: today(), skip, n: 6 }).map(p => p.id);
+function vPlanBuy() {
+  const { need, pantry } = planNeeds(recipes(), state), ids = Object.keys(need);
+  const left = ids.filter(i => !ui.home.includes(i)).length;
+  return `<p class="meta">${t('planBuyInfo')}</p>
+  ${AISLES.map(a => {
+    const x = ids.filter(i => (DB.ingredients[i]?.aisle ?? 'other') === a);
+    return x.length ? `<h3>${t(a)}</h3><div class="shop">${x.map(i => { const h = ui.home.includes(i);
+      return `<button class="have ${h ? 'done' : ''}" data-act="home" data-v="${i}" aria-pressed="${h}"><span>${esc(ingName(i))}</span><b>${h ? t('planHome') : amount(i, need[i])}</b></button>`; }).join('')}</div>` : '';
+  }).join('')}
+  ${pantry.length ? `<p class="note" style="margin-top:18px">${t('planPantry')}: ${esc(pantry.map(ingName).join(', '))}</p>` : ''}
+  <div class="stack"><button class="btn" data-act="planShop">${left ? t('planToShop', { n: left }) : t('planNone')}</button></div>`;
 }
 function listRecipes() {
   const q = plain(ui.q);
@@ -136,7 +188,7 @@ function vRecipes() {
 function vRecipe(id) {
   const r = find(id);
   if (!r) return `<p class="empty">${t('notFound')}</p>`;
-  const p = ui.portions[id] ?? r.portions, f = p / r.portions;
+  const p = portionsOf(r), f = p / r.portions;
   const flagged = x => r.ing.filter(([i]) => DB.ingredients[i].flags.includes(x)).map(([i]) => ingName(i)).join(', ');
   const amounts = r.ing.filter(([, q]) => q), pantry = r.ing.filter(([, q]) => !q).map(([i]) => ingName(i)).join(', ');
   const notes = state.notes.filter(n => n.rid === id);
@@ -152,7 +204,8 @@ function vRecipe(id) {
     ${pantry ? `<p class="meta" style="margin-top:10px">${t('pantry')}: ${esc(pantry)}</p>` : ''}
     <div class="stack"><button class="btn alt" data-act="toShop">${t('addShop')}</button></div>
     <h3>${t('steps')}</h3><ol class="steps">${r.steps[lang].map(s => `<li><span>${esc(s)}</span></li>`).join('')}</ol>`;
-  return `${body}<div class="stack" style="margin-top:22px"><button class="btn" data-act="cook">${t('cooked')}</button></div>
+  return `${body}<div class="stack" style="margin-top:22px"><button class="btn" data-act="cook">${t('cooked')}</button>
+    ${r.pending ? '' : `<button class="btn alt" data-act="planToggle" data-v="${esc(id)}">${t(planOf(id) ? 'planOut' : 'planTo')}</button>`}</div>
     <h3>${t('notes')}</h3>${notes.map(n => `<div class="row"><span style="flex:1">${esc(n.text)}</span><button class="link red" data-act="unnote" data-v="${esc(n.id)}">${t('del')}</button></div>`).join('')}
     <div class="stack"><input id="note" aria-label="${t('notes')}" placeholder="${t('notePh')}" maxlength="400"><button class="btn alt" data-act="note">${t('addNote')}</button></div>
     ${r.pending ? `<button class="link red" data-act="unown">${t('del')}</button>` : `<button class="link" data-act="hide">${t(state.hidden.includes(id) ? 'unhide' : 'hide')}</button>`}`;
@@ -202,11 +255,11 @@ const route = () => { const [, a = 'today', b] = location.hash.split('/'); retur
 function render() {
   const { a, b } = route();
   document.documentElement.lang = lang;
-  const views = { today: vToday, recipes: vRecipes, shop: vShop, history: vHistory, settings: vSettings, r: () => vRecipe(b) };
-  const title = a === 'r' ? find(b)?.[lang] ?? t('notFound') : t(a === 'today' ? 'app' : a in views ? a : 'app');
+  const views = { today: vToday, plan: vPlan, recipes: vRecipes, shop: vShop, history: vHistory, settings: vSettings, r: () => vRecipe(b) };
+  const title = a === 'r' ? find(b)?.[lang] ?? t('notFound') : a === 'plan' && b ? t(b === 'buy' ? 'planBuy' : 'planPick') : t(a === 'today' ? 'app' : a in views ? a : 'app');
   $('#title').textContent = title; document.title = title;
   $('#gear').innerHTML = svg('settings'); $('#gear').setAttribute('aria-label', t('settings'));
-  $('#nav').innerHTML = ['today', 'recipes', 'shop', 'history'].map(n => `<a href="#/${n}" ${a === n || (a === 'r' && n === 'recipes') ? 'aria-current="page"' : ''}>${svg(n)}${t(n)}</a>`).join('');
+  $('#nav').innerHTML = ['today', 'plan', 'recipes', 'shop', 'history'].map(n => `<a href="#/${n}" ${a === n || (a === 'r' && n === 'recipes') ? 'aria-current="page"' : ''}>${svg(n)}${t(n)}</a>`).join('');
   $('#main').innerHTML = loadFailed && a !== 'settings' ? `<p class="empty">${t('loadErr')}</p>` : !DB.recipes.length && a !== 'settings' ? '' : (views[a] || vToday)();
 }
 let toastTimer;
@@ -243,13 +296,24 @@ const ACT = {
   more: () => { ui.skip.push(...ui.shown); }, restart: () => { ui.skip = []; },
   have: v => { ui.have.push(v); ui.skip = []; }, unhave: v => { ui.have = ui.have.filter(h => h !== v); ui.skip = []; },
   who: v => { who = v; store.set('who', v); }, lang: v => { lang = v; store.set('lang', v); setSync(syncState); },
-  port: v => { const { b } = route(), r = find(b); ui.portions[b] = Math.min(12, Math.max(1, (ui.portions[b] ?? r.portions) + +v)); },
+  port: v => { const { b } = route(), r = find(b); ui.portions[b] = Math.min(12, Math.max(1, portionsOf(r) + +v)); },
+  planToggle: v => { const r = find(v); act(planOf(v) ? { t: 'unplan', rid: v } : { t: 'plan', rid: v, portions: portionsOf(r), date: today() }); },
+  unplan: v => act({ t: 'unplan', rid: v }),
+  offerMore: () => { ui.offer.seen.push(...ui.offer.ids); ui.offer.ids = offerMeals(ui.offer.seen); scrollTo(0, 0); },
+  offerRestart: () => { ui.offer = null; },
+  home: v => { ui.home = ui.home.includes(v) ? ui.home.filter(h => h !== v) : [...ui.home, v]; },
+  planShop: () => {
+    const { need } = planNeeds(recipes(), state), ids = Object.keys(need).filter(i => !ui.home.includes(i));
+    if (ids.length) act({ t: 'shopAdd', items: ids.map(ing => ({ id: uid(), ing, qty: +need[ing].toFixed(2), done: false })) });
+    act({ t: 'planBought', rids: state.plan.filter(p => !p.bought).map(p => p.rid) });
+    ui.home = []; location.hash = ids.length ? '#/shop' : '#/plan'; if (ids.length) toast(t('added'));
+  },
   toShop: () => {
-    const { b } = route(), r = find(b), f = (ui.portions[b] ?? r.portions) / r.portions;
+    const { b } = route(), r = find(b), f = portionsOf(r) / r.portions;
     act({ t: 'shopAdd', items: r.ing.filter(([, q]) => q).map(([ing, q]) => ({ id: uid(), ing, qty: +(q * f).toFixed(2), done: false })) });
     toast(t('added'));
   },
-  cook: () => { const r = find(route().b); openSheet({ isNew: true, id: uid(), rid: r.id, date: today(), portions: ui.portions[r.id] ?? r.portions, cost: cost(r) }); return true; },
+  cook: () => { const r = find(route().b); openSheet({ isNew: true, id: uid(), rid: r.id, date: today(), portions: portionsOf(r), cost: cost(r) }); return true; },
   rate: v => { const c = state.cooks.find(c => c.id === v); openSheet({ id: c.id, rid: c.rid, cost: cost(find(c.rid)), ...(c.ratings?.[who] || {}) }); return true; },
   own: () => { openSheet({ own: true }); return true; },
   close: () => { $('#sheet').close(); },
@@ -305,7 +369,7 @@ document.addEventListener('submit', e => {
     done(t('saved'));
   }
 });
-window.addEventListener('hashchange', () => { $('#sheet').close(); render(); scrollTo(0, 0); $('#main').focus({ preventScroll: true }); });
+window.addEventListener('hashchange', () => { if (route().a !== 'plan' && route().a !== 'r') ui.offer = null; $('#sheet').close(); render(); scrollTo(0, 0); $('#main').focus({ preventScroll: true }); });
 document.addEventListener('visibilitychange', () => { if (!document.hidden) { sync(); render(); } });
 window.addEventListener('online', sync);
 setInterval(() => { if (!document.hidden && token) sync(); }, 60000);

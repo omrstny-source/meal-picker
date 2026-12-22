@@ -3,7 +3,7 @@ const GAP = { loved: 14, unrated: 21, okay: 28 }; // days before a meal may retu
 const SIMILAR_DAYS = 4;
 
 function emptyState() {
-  return { v: 1, cooks: [], costs: {}, notes: [], hidden: [], own: [], shop: [], devices: {} };
+  return { v: 1, cooks: [], costs: {}, notes: [], hidden: [], own: [], shop: [], plan: [], devices: {} };
 }
 
 // Every change is a small operation, so two phones can edit at once: each phone
@@ -16,7 +16,13 @@ function applyOp(state, op) {
   };
   switch (op.t) {
     case 'hello': s.devices[op.who] = op.date; break;
-    case 'cook': put(s.cooks, { id: op.id, rid: op.rid, date: op.date, portions: op.portions, ratings: {} }); break;
+    case 'cook': put(s.cooks, { id: op.id, rid: op.rid, date: op.date, portions: op.portions, ratings: {} });
+      s.plan = s.plan.filter(p => p.rid !== op.rid); break;
+    case 'plan': // keyed by recipe, so both phones picking the same meal gives one entry
+      if (!s.plan.some(p => p.rid === op.rid)) s.plan.push({ rid: op.rid, portions: op.portions, date: op.date, bought: false });
+      break;
+    case 'unplan': s.plan = s.plan.filter(p => p.rid !== op.rid); break;
+    case 'planBought': s.plan.forEach(p => { if (op.rids.includes(p.rid)) p.bought = true; }); break;
     case 'uncook': s.cooks = s.cooks.filter(c => c.id !== op.id); break;
     case 'rate': {
       const c = s.cooks.find(c => c.id === op.id);
@@ -72,8 +78,10 @@ function eligible(r, state, today, relaxed) {
 
 function suggest(recipes, state, { meal, today, have = [], skip = [], n = 3 }) {
   const byId = Object.fromEntries(recipes.map(r => [r.id, r]));
+  const planned = (state.plan || []).map(p => p.rid);
   const recent = state.cooks.filter(c => { const d = daysBetween(c.date, today); return d >= 0 && d < SIMILAR_DAYS; })
-    .map(c => byId[c.rid]).filter(Boolean);
+    .map(c => c.rid).concat(planned) // planned meals count too, so a plan stays varied
+    .map(id => byId[id]).filter(Boolean);
   const recentCostly = recent.some(r => (state.costs[r.id] || r.cost) === 3);
   // Learned taste: loved proteins and styles score up, disliked ones down.
   const like = {};
@@ -84,7 +92,7 @@ function suggest(recipes, state, { meal, today, have = [], skip = [], n = 3 }) {
   // If too few are left, okay and unrated meals may return after two weeks as well.
   const mine = recipes.filter(r => r.meal === meal);
   const relaxed = mine.filter(r => eligible(r, state, today)).length < n;
-  const pool = mine.filter(r => !skip.includes(r.id) && eligible(r, state, today, relaxed))
+  const pool = mine.filter(r => !skip.includes(r.id) && !planned.includes(r.id) && eligible(r, state, today, relaxed))
     .map(r => {
       const v = verdict(state, r.id), ago = lastCooked(state, r.id, today);
       const hits = have.filter(h => r.ing.some(([i]) => i === h)).length;
@@ -115,6 +123,27 @@ function suggest(recipes, state, { meal, today, have = [], skip = [], n = 3 }) {
       : recent.length && !p.sameMain ? 'change' : 'fresh', ago: p.ago, hits: p.hits }));
 }
 
+// Fresh fish and mince spoil first, other raw meat next.
+const SPOILS = ['salmon', 'cod', 'trout', 'shrimp', 'beef_mince', 'turkey_mince'];
+const KEEPS = ['turkey_ham', 'beef_jerky'];
+function urgency(r, ingredients) {
+  const ids = r.ing.map(([i]) => i);
+  if (ids.some(i => SPOILS.includes(i))) return 0;
+  return ids.some(i => ingredients[i]?.aisle === 'meat' && !KEEPS.includes(i)) ? 1 : 2;
+}
+
+const lunchDays = (r, portions) => Math.max(1, Math.min(Math.floor(portions / 2), r.keeps || 2));
+
+// One list for all planned meals that have not been bought yet.
+function planNeeds(recipes, state) {
+  const need = {}, pantry = new Set();
+  state.plan.filter(p => !p.bought).forEach(p => {
+    const r = recipes.find(r => r.id === p.rid);
+    r?.ing.forEach(([i, q]) => { if (q) need[i] = (need[i] || 0) + q * p.portions / r.portions; else pantry.add(i); });
+  });
+  return { need, pantry: [...pantry] };
+}
+
 // A batch lunch covers portions / 2 days for two people.
 function covered(recipes, state, today) {
   return state.cooks.map(c => {
@@ -126,4 +155,4 @@ function covered(recipes, state, today) {
   }).filter(Boolean)[0] || null;
 }
 
-if (typeof module !== 'undefined') module.exports = { emptyState, applyOp, verdict, suggest, covered, eligible, daysBetween };
+if (typeof module !== 'undefined') module.exports = { emptyState, applyOp, verdict, suggest, covered, eligible, daysBetween, urgency, lunchDays, planNeeds };
