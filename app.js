@@ -312,4 +312,4 @@ setInterval(() => { if (!document.hidden && token) sync(); }, 60000);
 
 render();
 fetch('recipes.json').then(r => { if (!r.ok) throw r; return r.json(); }).then(d => { DB = d; }).catch(() => { loadFailed = true; }).then(() => { render(); sync(); });
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {}); // without it the app still works online
